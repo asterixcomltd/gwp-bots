@@ -9,175 +9,176 @@
     here was chosen to hit a target win rate — see config.js header.
 
 ── SUMMARY ─────────────────────────────────────────────────────────
-  Total signals fired    : 110  (~2.14/week across all symbols)
-  Closed trades          : 110
+  Total signals fired    : 106  (~2.06/week across all symbols)
+  Closed trades          : 106
   Open (unrealised)      : 0
-  Win rate (all closed)  : 66.4%  (73W / 37L)
-  No-real-loss rate      : 97.3%  (107 no-loss / 3 real loss — excludes 34 breakeven scratches; this is NOT the same as "win rate")
-  Profit factor          : 53.80
-  Total R accumulated    : 75.50R
-  Avg win / avg loss     : +1.05R / -0.04R
-  Avg hours held         : 64h
+  Win rate (all closed)  : 66.0%  (70W / 36L)
+  No-real-loss rate      : 97.2%  (103 no-loss / 3 real loss — excludes 33 breakeven scratches; this is NOT the same as "win rate")
+  Profit factor          : 51.96
+  Total R accumulated    : 72.87R
+  Avg win / avg loss     : +1.06R / -0.04R
+  Avg hours held         : 63h
 
 ── OUTCOME BREAKDOWN ───────────────────────────────────────────────
   TP1 reached (partial banked) : 53
   TP2 reached (full target)    : 22
     ..of which runner gave back to BE : 31
   SL hits                      : 1
-  BE hits (never reached TP1)  : 34
-  Timeouts                     : 22
+  BE hits (never reached TP1)  : 33
+  Timeouts                     : 19
 
 ── $ P&L SIMULATION (1.5% risk/trade + 0.1% slippage, $1000 start) ──
-  Final capital : $2532.52  (153.3% return)  |  Max drawdown: 1.8%
+  Final capital : $2451.68  (145.2% return)  |  Max drawdown: 1.8%
 
 ── TIMEFRAME VOTE BREAKDOWN ────────────────────────────────────────
-  4/6 agreement: 92 signals
-  5/6 agreement: 16 signals
-  6/6 agreement: 2 signals
+  4/6 agreement: 90 signals
+  5/6 agreement: 15 signals
+  6/6 agreement: 1 signals
 
 ── BY SYMBOL ───────────────────────────────────────────────────────
   ETH-USDT   8 trades | 63% WR | 5.34R total
-  SOL-USDT   5 trades | 80% WR | 4.55R total
+  SOL-USDT   4 trades | 75% WR | 3.97R total
   BTC-USDT   8 trades | 75% WR | 4.42R total
-  XRP-USDT   4 trades | 100% WR | 3.27R total
+  XRP-USDT   5 trades | 80% WR | 3.27R total
   ADA-USDT   4 trades | 50% WR | 1.26R total
   DOGE-USDT  5 trades | 60% WR | 1.85R total
   AVAX-USDT  9 trades | 78% WR | 10.66R total
-  LINK-USDT  6 trades | 67% WR | 3.55R total
+  LINK-USDT  5 trades | 60% WR | 3.03R total
   BNB-USDT   4 trades | 50% WR | 3.15R total
-  DOT-USDT   7 trades | 0% WR | 0.00R total
+  DOT-USDT   6 trades | 0% WR | 0.00R total
   LTC-USDT   4 trades | 75% WR | 1.71R total
   TRX-USDT   4 trades | 75% WR | 3.60R total
   POL-USDT   8 trades | 63% WR | 4.82R total
   MNT-USDT   2 trades | 100% WR | 2.82R total
   ATOM-USDT  7 trades | 71% WR | 4.77R total
-  NEAR-USDT  5 trades | 20% WR | 1.27R total
+  NEAR-USDT  4 trades | 25% WR | 1.27R total
   APT-USDT   5 trades | 80% WR | 4.44R total
   ARB-USDT   4 trades | 75% WR | 1.87R total
   OP-USDT    4 trades | 100% WR | 3.97R total
-  SUI-USDT   7 trades | 86% WR | 8.18R total
+  SUI-USDT   6 trades | 83% WR | 6.65R total
 
 ── BY DIRECTION ────────────────────────────────────────────────────
   SELL   40 trades | 70% WR | 32.18R total
-  BUY    70 trades | 64% WR | 43.32R total
+  BUY    66 trades | 64% WR | 40.69R total
 
 ── BY CONFIDENCE TIER (drives RISK_TIER_MATRIX) ─────────────────────
-  no-2H-confirm   93 trades | 61.3% WR | 1 SL | 57.67R total
-  2H-confirmed    17 trades | 94.1% WR | 0 SL | 17.83R total
+  no-2H-confirm   90 trades | 61.1% WR | 1 SL | 56.57R total
+  2H-confirmed    16 trades | 93.8% WR | 0 SL | 16.30R total
 
 ── BY PIVOT (drives RISK_TIER_MATRIX) ───────────────────────────────
-  VWAP            72 trades | 58.3% WR | 1 SL | 45.54R total
-  VAL             21 trades | 81.0% WR | 0 SL | 16.21R total
+  VWAP            69 trades | 56.5% WR | 1 SL | 42.91R total
+  VAL             20 trades | 85.0% WR | 0 SL | 16.21R total
   VAH             11 trades | 72.7% WR | 0 SL | 6.80R total
   POC             6 trades | 100.0% WR | 0 SL | 6.95R total
 
 ── BY FIB LEVEL ──────────────────────────────────────────────────────
-  78.6%           110 trades | 66.4% WR | 1 SL | 75.50R total
+  78.6%           106 trades | 66.0% WR | 1 SL | 72.87R total
 
 ── BY VOTE TALLY (drives VOTE_STRENGTH_MULT) ────────────────────────
-  4-of-6          92 trades | 63.0% WR | 1 SL | 58.49R total
-  5-of-6          16 trades | 81.3% WR | 0 SL | 14.21R total
-  6-of-6          2 trades | 100.0% WR | 0 SL | 2.80R total
+  4-of-6          90 trades | 63.3% WR | 1 SL | 57.97R total
+  5-of-6          15 trades | 80.0% WR | 0 SL | 13.63R total
+  6-of-6          1 trades | 100.0% WR | 0 SL | 1.27R total
 
 ── BY MULTI-TF POC ALIGNMENT (POC pivot only) ───────────────────────
   aligned (H3+H4)      5 trades | 100.0% WR | 0 SL | 4.97R total
   aligned (H4)         1 trades | 100.0% WR | 0 SL | 1.98R total
 
 ── BY MULTI-TF FIB ALIGNMENT (all pivots — DUAL_MULTI_TF_GATE) ──────
-  aligned (H3+H4)      109 trades | 67.0% WR | 1 SL | 75.73R total
+  aligned (H3+H4)      105 trades | 66.7% WR | 1 SL | 73.10R total
   aligned (H4)         1 trades | 0.0% WR | 0 SL | -0.23R total
 
 ── FUNNEL DIAGNOSTICS (M15 ticks surviving each gate, per symbol) ───
   ETH-USDT:
-    scanned=32611  voteOk=19678(bull=9548/bear=10130)  volatilityOk=19678  structureOk=19678
-    notOverExtended=19678  nearZone=1539  prominenceOk=326  confluenceOk=326  htf2hAligned=318  dualMultiTFOk=176
+    scanned=32611  voteOk=19463(bull=9413/bear=10050)  volatilityOk=19463  structureOk=19463
+    notOverExtended=19463  nearZone=1507  prominenceOk=326  confluenceOk=326  htf2hAligned=318  dualMultiTFOk=176
     notInvalidated=170  cooldownOk=170  triggerOk=16  timingOk=0  driftOk=16  tp2RangeOk=8  opened=8
   SOL-USDT:
-    scanned=32934  voteOk=19149(bull=8982/bear=10167)  volatilityOk=19149  structureOk=19149
-    notOverExtended=19149  nearZone=1321  prominenceOk=368  confluenceOk=368  htf2hAligned=361  dualMultiTFOk=196
-    notInvalidated=196  cooldownOk=196  triggerOk=5  timingOk=0  driftOk=5  tp2RangeOk=5  opened=5
+    scanned=33215  voteOk=19061(bull=8798/bear=10263)  volatilityOk=19061  structureOk=19061
+    notOverExtended=19061  nearZone=1304  prominenceOk=354  confluenceOk=354  htf2hAligned=347  dualMultiTFOk=195
+    notInvalidated=195  cooldownOk=195  triggerOk=4  timingOk=0  driftOk=4  tp2RangeOk=4  opened=4
   BTC-USDT:
-    scanned=32879  voteOk=20938(bull=10097/bear=10841)  volatilityOk=20938  structureOk=20938
-    notOverExtended=20938  nearZone=1487  prominenceOk=457  confluenceOk=457  htf2hAligned=445  dualMultiTFOk=156
+    scanned=32879  voteOk=21074(bull=9776/bear=11298)  volatilityOk=21074  structureOk=21074
+    notOverExtended=21074  nearZone=1366  prominenceOk=428  confluenceOk=428  htf2hAligned=416  dualMultiTFOk=156
     notInvalidated=156  cooldownOk=156  triggerOk=8  timingOk=0  driftOk=8  tp2RangeOk=8  opened=8
   XRP-USDT:
-    scanned=32683  voteOk=18938(bull=5060/bear=13878)  volatilityOk=18938  structureOk=18938
-    notOverExtended=18938  nearZone=1387  prominenceOk=142  confluenceOk=142  htf2hAligned=106  dualMultiTFOk=86
-    notInvalidated=86  cooldownOk=86  triggerOk=4  timingOk=0  driftOk=4  tp2RangeOk=4  opened=4
+    scanned=32606  voteOk=19023(bull=5008/bear=14015)  volatilityOk=19023  structureOk=19023
+    notOverExtended=19023  nearZone=1371  prominenceOk=143  confluenceOk=143  htf2hAligned=107  dualMultiTFOk=87
+    notInvalidated=87  cooldownOk=87  triggerOk=5  timingOk=0  driftOk=5  tp2RangeOk=5  opened=5
   ADA-USDT:
-    scanned=34141  voteOk=20916(bull=6814/bear=14102)  volatilityOk=20916  structureOk=20916
-    notOverExtended=20916  nearZone=2172  prominenceOk=699  confluenceOk=699  htf2hAligned=581  dualMultiTFOk=319
+    scanned=34141  voteOk=20851(bull=6623/bear=14228)  volatilityOk=20851  structureOk=20851
+    notOverExtended=20851  nearZone=2108  prominenceOk=659  confluenceOk=659  htf2hAligned=541  dualMultiTFOk=319
     notInvalidated=319  cooldownOk=319  triggerOk=8  timingOk=0  driftOk=8  tp2RangeOk=4  opened=4
   DOGE-USDT:
-    scanned=33695  voteOk=19894(bull=5231/bear=14663)  volatilityOk=19894  structureOk=19894
-    notOverExtended=19894  nearZone=1242  prominenceOk=321  confluenceOk=321  htf2hAligned=301  dualMultiTFOk=301
-    notInvalidated=301  cooldownOk=301  triggerOk=7  timingOk=0  driftOk=7  tp2RangeOk=5  opened=5
+    scanned=33695  voteOk=19815(bull=5230/bear=14585)  volatilityOk=19815  structureOk=19815
+    notOverExtended=19815  nearZone=1241  prominenceOk=320  confluenceOk=320  htf2hAligned=300  dualMultiTFOk=300
+    notInvalidated=300  cooldownOk=300  triggerOk=7  timingOk=0  driftOk=7  tp2RangeOk=5  opened=5
   AVAX-USDT:
-    scanned=31826  voteOk=20051(bull=7088/bear=12963)  volatilityOk=20051  structureOk=20051
-    notOverExtended=20051  nearZone=1691  prominenceOk=708  confluenceOk=708  htf2hAligned=692  dualMultiTFOk=667
+    scanned=31826  voteOk=20089(bull=7069/bear=13020)  volatilityOk=20089  structureOk=20089
+    notOverExtended=20089  nearZone=1691  prominenceOk=708  confluenceOk=708  htf2hAligned=692  dualMultiTFOk=667
     notInvalidated=667  cooldownOk=657  triggerOk=45  timingOk=0  driftOk=45  tp2RangeOk=9  opened=9
   LINK-USDT:
-    scanned=33644  voteOk=21533(bull=9485/bear=12048)  volatilityOk=21533  structureOk=21533
-    notOverExtended=21533  nearZone=2049  prominenceOk=433  confluenceOk=433  htf2hAligned=363  dualMultiTFOk=316
-    notInvalidated=316  cooldownOk=316  triggerOk=6  timingOk=0  driftOk=6  tp2RangeOk=6  opened=6
+    scanned=33925  voteOk=21550(bull=9466/bear=12084)  volatilityOk=21550  structureOk=21550
+    notOverExtended=21550  nearZone=2120  prominenceOk=436  confluenceOk=436  htf2hAligned=362  dualMultiTFOk=315
+    notInvalidated=315  cooldownOk=315  triggerOk=5  timingOk=0  driftOk=5  tp2RangeOk=5  opened=5
   BNB-USDT:
-    scanned=33663  voteOk=20846(bull=10155/bear=10691)  volatilityOk=20846  structureOk=20846
-    notOverExtended=20846  nearZone=1657  prominenceOk=452  confluenceOk=452  htf2hAligned=452  dualMultiTFOk=260
+    scanned=33663  voteOk=20942(bull=9996/bear=10946)  volatilityOk=20942  structureOk=20942
+    notOverExtended=20942  nearZone=1627  prominenceOk=452  confluenceOk=452  htf2hAligned=452  dualMultiTFOk=260
     notInvalidated=260  cooldownOk=260  triggerOk=8  timingOk=0  driftOk=8  tp2RangeOk=4  opened=4
   DOT-USDT:
-    scanned=33961  voteOk=22306(bull=6437/bear=15869)  volatilityOk=22306  structureOk=22306
-    notOverExtended=22306  nearZone=1828  prominenceOk=728  confluenceOk=728  htf2hAligned=628  dualMultiTFOk=566
-    notInvalidated=566  cooldownOk=566  triggerOk=7  timingOk=0  driftOk=7  tp2RangeOk=7  opened=7
+    scanned=34180  voteOk=22320(bull=6408/bear=15912)  volatilityOk=22320  structureOk=22320
+    notOverExtended=22320  nearZone=1799  prominenceOk=699  confluenceOk=699  htf2hAligned=599  dualMultiTFOk=537
+    notInvalidated=537  cooldownOk=537  triggerOk=6  timingOk=0  driftOk=6  tp2RangeOk=6  opened=6
   LTC-USDT:
-    scanned=33557  voteOk=21509(bull=8353/bear=13156)  volatilityOk=21509  structureOk=21509
-    notOverExtended=21509  nearZone=2424  prominenceOk=853  confluenceOk=853  htf2hAligned=833  dualMultiTFOk=739
+    scanned=33557  voteOk=21224(bull=8337/bear=12887)  volatilityOk=21224  structureOk=21224
+    notOverExtended=21224  nearZone=2380  prominenceOk=837  confluenceOk=837  htf2hAligned=833  dualMultiTFOk=739
     notInvalidated=711  cooldownOk=711  triggerOk=81  timingOk=0  driftOk=77  tp2RangeOk=4  opened=4
   TRX-USDT:
-    scanned=33393  voteOk=22294(bull=13012/bear=9282)  volatilityOk=22294  structureOk=22294
-    notOverExtended=22294  nearZone=1538  prominenceOk=599  confluenceOk=599  htf2hAligned=558  dualMultiTFOk=512
+    scanned=33393  voteOk=22498(bull=12983/bear=9515)  volatilityOk=22498  structureOk=22498
+    notOverExtended=22498  nearZone=1509  prominenceOk=599  confluenceOk=599  htf2hAligned=558  dualMultiTFOk=512
     notInvalidated=512  cooldownOk=512  triggerOk=28  timingOk=0  driftOk=28  tp2RangeOk=4  opened=4
   POL-USDT:
-    scanned=33217  voteOk=19869(bull=6130/bear=13739)  volatilityOk=19869  structureOk=19869
-    notOverExtended=19869  nearZone=1432  prominenceOk=452  confluenceOk=452  htf2hAligned=452  dualMultiTFOk=384
+    scanned=33217  voteOk=19935(bull=6130/bear=13805)  volatilityOk=19935  structureOk=19935
+    notOverExtended=19935  nearZone=1432  prominenceOk=452  confluenceOk=452  htf2hAligned=452  dualMultiTFOk=384
     notInvalidated=384  cooldownOk=382  triggerOk=18  timingOk=0  driftOk=18  tp2RangeOk=8  opened=8
   MNT-USDT:
-    scanned=33477  voteOk=21785(bull=5401/bear=16384)  volatilityOk=21785  structureOk=21785
-    notOverExtended=21785  nearZone=859  prominenceOk=140  confluenceOk=140  htf2hAligned=120  dualMultiTFOk=80
-    notInvalidated=80  cooldownOk=80  triggerOk=2  timingOk=0  driftOk=2  tp2RangeOk=2  opened=2
+    scanned=33477  voteOk=21934(bull=5502/bear=16432)  volatilityOk=21934  structureOk=21934
+    notOverExtended=21934  nearZone=910  prominenceOk=156  confluenceOk=156  htf2hAligned=136  dualMultiTFOk=96
+    notInvalidated=96  cooldownOk=96  triggerOk=2  timingOk=0  driftOk=2  tp2RangeOk=2  opened=2
   ATOM-USDT:
-    scanned=32760  voteOk=20926(bull=8093/bear=12833)  volatilityOk=20926  structureOk=20926
-    notOverExtended=20926  nearZone=1974  prominenceOk=1086  confluenceOk=1086  htf2hAligned=1020  dualMultiTFOk=859
+    scanned=32760  voteOk=20876(bull=8093/bear=12783)  volatilityOk=20876  structureOk=20876
+    notOverExtended=20876  nearZone=1974  prominenceOk=1086  confluenceOk=1086  htf2hAligned=1020  dualMultiTFOk=859
     notInvalidated=859  cooldownOk=859  triggerOk=81  timingOk=0  driftOk=81  tp2RangeOk=7  opened=7
   NEAR-USDT:
-    scanned=33965  voteOk=21928(bull=10160/bear=11768)  volatilityOk=21928  structureOk=21928
-    notOverExtended=21928  nearZone=1430  prominenceOk=348  confluenceOk=348  htf2hAligned=264  dualMultiTFOk=172
-    notInvalidated=172  cooldownOk=166  triggerOk=5  timingOk=0  driftOk=5  tp2RangeOk=5  opened=5
+    scanned=34031  voteOk=21916(bull=10232/bear=11684)  volatilityOk=21916  structureOk=21916
+    notOverExtended=21916  nearZone=1502  prominenceOk=344  confluenceOk=344  htf2hAligned=260  dualMultiTFOk=168
+    notInvalidated=168  cooldownOk=162  triggerOk=4  timingOk=0  driftOk=4  tp2RangeOk=4  opened=4
   APT-USDT:
-    scanned=32770  voteOk=21106(bull=6226/bear=14880)  volatilityOk=21106  structureOk=21106
-    notOverExtended=21106  nearZone=1578  prominenceOk=351  confluenceOk=351  htf2hAligned=351  dualMultiTFOk=268
+    scanned=32770  voteOk=20958(bull=6226/bear=14732)  volatilityOk=20958  structureOk=20958
+    notOverExtended=20958  nearZone=1578  prominenceOk=351  confluenceOk=351  htf2hAligned=351  dualMultiTFOk=268
     notInvalidated=268  cooldownOk=268  triggerOk=5  timingOk=0  driftOk=5  tp2RangeOk=5  opened=5
   ARB-USDT:
-    scanned=32835  voteOk=19840(bull=6953/bear=12887)  volatilityOk=19840  structureOk=19840
-    notOverExtended=19840  nearZone=1436  prominenceOk=454  confluenceOk=454  htf2hAligned=394  dualMultiTFOk=330
+    scanned=32835  voteOk=19710(bull=6796/bear=12914)  volatilityOk=19710  structureOk=19710
+    notOverExtended=19710  nearZone=1392  prominenceOk=454  confluenceOk=454  htf2hAligned=394  dualMultiTFOk=330
     notInvalidated=330  cooldownOk=330  triggerOk=4  timingOk=0  driftOk=4  tp2RangeOk=4  opened=4
   OP-USDT:
-    scanned=32873  voteOk=20432(bull=5863/bear=14569)  volatilityOk=20432  structureOk=20432
-    notOverExtended=20432  nearZone=1300  prominenceOk=400  confluenceOk=400  htf2hAligned=365  dualMultiTFOk=179
+    scanned=32873  voteOk=20557(bull=5786/bear=14771)  volatilityOk=20557  structureOk=20557
+    notOverExtended=20557  nearZone=1223  prominenceOk=377  confluenceOk=377  htf2hAligned=365  dualMultiTFOk=179
     notInvalidated=179  cooldownOk=179  triggerOk=8  timingOk=0  driftOk=8  tp2RangeOk=4  opened=4
   SUI-USDT:
-    scanned=31943  voteOk=20948(bull=5950/bear=14998)  volatilityOk=20948  structureOk=20948
-    notOverExtended=20948  nearZone=1626  prominenceOk=214  confluenceOk=214  htf2hAligned=214  dualMultiTFOk=168
-    notInvalidated=168  cooldownOk=168  triggerOk=7  timingOk=0  driftOk=7  tp2RangeOk=7  opened=7
+    scanned=32744  voteOk=21592(bull=6302/bear=15290)  volatilityOk=21592  structureOk=21592
+    notOverExtended=21592  nearZone=1663  prominenceOk=216  confluenceOk=216  htf2hAligned=216  dualMultiTFOk=167
+    notInvalidated=167  cooldownOk=167  triggerOk=6  timingOk=0  driftOk=6  tp2RangeOk=6  opened=6
 
 ── PATTERN FREQUENCY ───────────────────────────────────────────────
-  CLOSE_REJECTION      68x
+  CLOSE_REJECTION      67x
   ENGULFING            42x
-  PIN_BAR              40x
+  PIN_BAR              37x
   LIQUIDITY_SWEEP      31x
-  POC_RECLAIM          21x
+  POC_RECLAIM          19x
   VAH_VAL_RECLAIM      3x
 
 ── RECENT TRADES (last 20) ─────────────────────────────────────────
+  ✅ 2026-08-22 05:45 | NEAR-USDT BUY | TP1+TP2 | +1.27R | 6/6 | CLOSE_REJECTION
   ❌ 2025-12-31 18:45 | APT-USDT SELL | BE | 0R | 4/6 | ENGULFING+CLOSE_REJECTION
   ✅ 2026-01-08 11:45 | APT-USDT SELL | TP1+BE | +0.61R | 4/6 | ENGULFING+CLOSE_REJECTION
   ✅ 2026-03-07 17:45 | APT-USDT SELL | TIMEOUT | +1.35R | 5/6 | POC_RECLAIM+PIN_BAR+CLOSE_REJECTION
@@ -191,7 +192,6 @@
   ✅ 2026-06-25 13:45 | OP-USDT SELL | TP1+BE | +0.6R | 4/6 | ENGULFING+CLOSE_REJECTION+LIQUIDITY_SWEEP
   ✅ 2026-07-11 23:45 | OP-USDT SELL | TP1+TP2 | +1.98R | 5/6 | CLOSE_REJECTION
   ✅ 2026-09-03 02:45 | OP-USDT BUY | TIMEOUT | +0.78R | 4/6 | CLOSE_REJECTION
-  ✅ 2025-12-02 15:45 | SUI-USDT BUY | TIMEOUT | +1.53R | 6/6 | CLOSE_REJECTION
   ✅ 2026-05-04 03:45 | SUI-USDT BUY | TP1+TP2 | +1.38R | 4/6 | PIN_BAR+ENGULFING
   ✅ 2026-07-01 07:15 | SUI-USDT BUY | TIMEOUT | +0.99R | 4/6 | PIN_BAR+ENGULFING
   ✅ 2026-07-23 17:45 | SUI-USDT SELL | TP1+TP2 | +2.1R | 4/6 | ENGULFING+CLOSE_REJECTION
