@@ -2241,6 +2241,71 @@
     "hoursHeld": 48
   },
   {
+    "symbol": "GBP/USD",
+    "direction": "BUY",
+    "entryTime": 1795767300,
+    "entryPrice": 1.30938834,
+    "slPrice": 1.3007607237321248,
+    "tp1Price": 1.320345,
+    "tp2Price": 1.3499848,
+    "origSlPrice": 1.3007607237321248,
+    "rr1": 1.27,
+    "rr2": 4.71,
+    "patterns": [
+      "PIN_BAR",
+      "ENGULFING"
+    ],
+    "pivot": "VWAP",
+    "fibPct": "78.6%",
+    "voteTally": "4/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H1",
+      "H3"
+    ],
+    "voteTotal": 6,
+    "structLabel": "H2",
+    "confluenceScore": 2,
+    "td9Confirms": false,
+    "slAtrMult": 0.25,
+    "prominence": {
+      "prominenceRatio": 2.7215762273902206,
+      "computed": true
+    },
+    "migration": {
+      "migrating": true,
+      "direction": "UP",
+      "distance": 0.014256150000000245,
+      "currentPOC": 1.3377248000000002,
+      "pastPOC": 1.32346865
+    },
+    "nakedPOC": {
+      "naked": false,
+      "priorPOC": 1.3234949999999999,
+      "tested": true,
+      "aligned": false
+    },
+    "multiTFPOC": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H4"
+      ]
+    },
+    "multiTFFib": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "exitTime": 1795962600,
+    "exitPrice": 1.30982,
+    "result": "OPEN",
+    "rr": 0.05,
+    "hoursHeld": 54
+  },
+  {
     "symbol": "USD/JPY",
     "direction": "SELL",
     "entryTime": 1777545900,
@@ -4808,71 +4873,6 @@
   },
   {
     "symbol": "EUR/JPY",
-    "direction": "SELL",
-    "entryTime": 1764560700,
-    "entryPrice": 180.7802054062,
-    "slPrice": 182.07279777163964,
-    "tp1Price": 179.14199835,
-    "tp2Price": 175.2318339935,
-    "origSlPrice": 182.07279777163964,
-    "rr1": 1.27,
-    "rr2": 4.29,
-    "patterns": [
-      "PIN_BAR",
-      "ENGULFING"
-    ],
-    "pivot": "VWAP",
-    "fibPct": "78.6%",
-    "voteTally": "4/6",
-    "agreeing": [
-      "M15",
-      "M30",
-      "H1",
-      "H3"
-    ],
-    "voteTotal": 6,
-    "structLabel": "H2",
-    "confluenceScore": 2,
-    "td9Confirms": false,
-    "slAtrMult": 0.25,
-    "prominence": {
-      "prominenceRatio": 1.7717088782135981,
-      "computed": true
-    },
-    "migration": {
-      "migrating": false,
-      "direction": null,
-      "distance": 0,
-      "currentPOC": null,
-      "pastPOC": null
-    },
-    "nakedPOC": {
-      "naked": false,
-      "priorPOC": null,
-      "tested": null,
-      "aligned": false
-    },
-    "multiTFPOC": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H4"
-      ]
-    },
-    "multiTFFib": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "result": "EARLY_TIMEOUT",
-    "exitPrice": 181.13547,
-    "rr": -0.27,
-    "exitTime": 1764813600,
-    "hoursHeld": 70
-  },
-  {
-    "symbol": "EUR/JPY",
     "direction": "BUY",
     "entryTime": 1773699300,
     "entryPrice": 182.40036024,
@@ -5632,73 +5632,6 @@
     "rr": 0.6,
     "exitTime": 1793718000,
     "hoursHeld": 64
-  },
-  {
-    "symbol": "EUR/GBP",
-    "direction": "BUY",
-    "entryTime": 1764675900,
-    "entryPrice": 0.87713302214,
-    "slPrice": 0.87713302214,
-    "tp1Price": 0.880545005,
-    "tp2Price": 0.8864052098499999,
-    "origSlPrice": 0.8743612571243199,
-    "rr1": 1.23,
-    "rr2": 3.35,
-    "patterns": [
-      "ENGULFING",
-      "CLOSE_REJECTION"
-    ],
-    "pivot": "VWAP",
-    "fibPct": "78.6%",
-    "voteTally": "4/6",
-    "agreeing": [
-      "M15",
-      "M30",
-      "H1",
-      "H3"
-    ],
-    "voteTotal": 6,
-    "structLabel": "H2",
-    "confluenceScore": 2,
-    "td9Confirms": false,
-    "slAtrMult": 0.25,
-    "prominence": {
-      "prominenceRatio": 3.014304729642802,
-      "computed": true
-    },
-    "migration": {
-      "migrating": false,
-      "direction": null,
-      "distance": 0,
-      "currentPOC": null,
-      "pastPOC": null
-    },
-    "nakedPOC": {
-      "naked": false,
-      "priorPOC": null,
-      "tested": null,
-      "aligned": false
-    },
-    "multiTFPOC": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "multiTFFib": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "beMoved": true,
-    "result": "BE",
-    "exitPrice": 0.87713302214,
-    "rr": 0,
-    "exitTime": 1764754200,
-    "hoursHeld": 22
   },
   {
     "symbol": "EUR/GBP",
@@ -6673,6 +6606,76 @@
     "rr": 0,
     "exitTime": 1793516400,
     "hoursHeld": 4
+  },
+  {
+    "symbol": "EUR/GBP",
+    "direction": "SELL",
+    "entryTime": 1795823100,
+    "entryPrice": 0.837775,
+    "slPrice": 0.837775,
+    "tp1Price": 0.8355770983881367,
+    "tp2Price": 0.8340888000000001,
+    "origSlPrice": 0.8396065846765529,
+    "rr1": 1.2,
+    "rr2": 2.01,
+    "patterns": [
+      "PIN_BAR",
+      "ENGULFING",
+      "CLOSE_REJECTION"
+    ],
+    "pivot": "VAH",
+    "fibPct": "78.6%",
+    "voteTally": "4/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H1",
+      "H4"
+    ],
+    "voteTotal": 6,
+    "structLabel": "H2",
+    "confluenceScore": 2,
+    "td9Confirms": false,
+    "slAtrMult": 0.25,
+    "prominence": {
+      "prominenceRatio": 2.4187223276407273,
+      "computed": true
+    },
+    "migration": {
+      "migrating": true,
+      "direction": "DOWN",
+      "distance": -0.001132299999999975,
+      "currentPOC": 0.834716,
+      "pastPOC": 0.8358483
+    },
+    "nakedPOC": {
+      "naked": true,
+      "priorPOC": 0.85765025,
+      "tested": false,
+      "aligned": false
+    },
+    "multiTFPOC": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "multiTFFib": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "beMoved": true,
+    "tp1Hit": true,
+    "halfR": 1.2,
+    "exitTime": 1795963500,
+    "exitPrice": 0.8348,
+    "result": "OPEN",
+    "rr": 1.41,
+    "hoursHeld": 39
   },
   {
     "symbol": "AUD/JPY",
