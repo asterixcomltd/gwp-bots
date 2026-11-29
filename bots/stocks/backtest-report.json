@@ -32,11 +32,11 @@
       "computed": true
     },
     "migration": {
-      "migrating": true,
-      "direction": "UP",
-      "distance": 32.775770249999994,
-      "currentPOC": 345.03249,
-      "pastPOC": 312.25671975
+      "migrating": false,
+      "direction": null,
+      "distance": 0,
+      "currentPOC": null,
+      "pastPOC": null
     },
     "nakedPOC": {
       "naked": true,
@@ -66,6 +66,75 @@
     "rr": 1.29,
     "exitTime": 1795207500,
     "hoursHeld": 4
+  },
+  {
+    "symbol": "AAPL",
+    "direction": "SELL",
+    "entryTime": 1795448700,
+    "entryPrice": 354.06333568,
+    "slPrice": 354.06333568,
+    "tp1Price": 344.9128825195282,
+    "tp2Price": 341.48249,
+    "origSlPrice": 361.68871331372657,
+    "rr1": 1.2,
+    "rr2": 1.65,
+    "patterns": [
+      "VAH_VAL_RECLAIM",
+      "ENGULFING",
+      "LIQUIDITY_SWEEP"
+    ],
+    "pivot": "VAH",
+    "fibPct": "78.6%",
+    "voteTally": "5/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H2",
+      "H3",
+      "H4"
+    ],
+    "voteTotal": 6,
+    "structLabel": "H2",
+    "confluenceScore": 1,
+    "td9Confirms": false,
+    "slAtrMult": 0.25,
+    "prominence": {
+      "prominenceRatio": 2.12935205585035,
+      "computed": true
+    },
+    "migration": {
+      "migrating": false,
+      "direction": null,
+      "distance": 0,
+      "currentPOC": null,
+      "pastPOC": null
+    },
+    "nakedPOC": {
+      "naked": true,
+      "priorPOC": 319.64599275,
+      "tested": false,
+      "aligned": false
+    },
+    "multiTFPOC": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "multiTFFib": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "beMoved": true,
+    "result": "BE",
+    "exitPrice": 354.06333568,
+    "rr": 0,
+    "exitTime": 1795553100,
+    "hoursHeld": 29
   },
   {
     "symbol": "MSFT",
@@ -178,8 +247,8 @@
     },
     "nakedPOC": {
       "naked": false,
-      "priorPOC": 347.09265000000005,
-      "tested": true,
+      "priorPOC": null,
+      "tested": null,
       "aligned": false
     },
     "multiTFPOC": {
@@ -619,28 +688,28 @@
     "hoursHeld": 265
   },
   {
-    "symbol": "V",
+    "symbol": "MA",
     "direction": "BUY",
-    "entryTime": 1790612100,
-    "entryPrice": 363.51717428,
-    "slPrice": 363.51717428,
-    "tp1Price": 368.8057714870635,
-    "tp2Price": 376.90112087,
-    "origSlPrice": 359.1100099407804,
+    "entryTime": 1795620600,
+    "entryPrice": 633.56879214,
+    "slPrice": 633.56879214,
+    "tp1Price": 646.6608791623146,
+    "tp2Price": 681.58329015,
+    "origSlPrice": 622.6587196214045,
     "rr1": 1.2,
-    "rr2": 3.04,
+    "rr2": 4.4,
     "patterns": [
       "ENGULFING",
       "CLOSE_REJECTION"
     ],
-    "pivot": "VWAP",
+    "pivot": "POC",
     "fibPct": "78.6%",
     "voteTally": "4/6",
     "agreeing": [
       "M15",
-      "M30",
-      "H1",
-      "H3"
+      "H2",
+      "H3",
+      "H4"
     ],
     "voteTotal": 6,
     "structLabel": "H2",
@@ -648,7 +717,7 @@
     "td9Confirms": false,
     "slAtrMult": 0.25,
     "prominence": {
-      "prominenceRatio": 15.05942457583446,
+      "prominenceRatio": 2.148182137948118,
       "computed": true
     },
     "migration": {
@@ -659,9 +728,9 @@
       "pastPOC": null
     },
     "nakedPOC": {
-      "naked": false,
-      "priorPOC": null,
-      "tested": null,
+      "naked": true,
+      "priorPOC": 567.97813625,
+      "tested": false,
       "aligned": false
     },
     "multiTFPOC": {
@@ -681,81 +750,10 @@
     "beMoved": true,
     "tp1Hit": true,
     "halfR": 1.2,
-    "result": "TP1+BE",
-    "exitPrice": 363.51717428,
-    "rr": 0.6,
-    "exitTime": 1790775000,
-    "hoursHeld": 45
-  },
-  {
-    "symbol": "XOM",
-    "direction": "BUY",
-    "entryTime": 1790862300,
-    "entryPrice": 158.80106786,
-    "slPrice": 158.80106786,
-    "tp1Price": 162.78226263597801,
-    "tp2Price": 167.13400174999998,
-    "origSlPrice": 155.48340554668496,
-    "rr1": 1.2,
-    "rr2": 2.51,
-    "patterns": [
-      "ENGULFING",
-      "CLOSE_REJECTION",
-      "LIQUIDITY_SWEEP"
-    ],
-    "pivot": "VAL",
-    "fibPct": "78.6%",
-    "voteTally": "5/6",
-    "agreeing": [
-      "M15",
-      "M30",
-      "H1",
-      "H2",
-      "H4"
-    ],
-    "voteTotal": 6,
-    "structLabel": "H2",
-    "confluenceScore": 1,
-    "td9Confirms": false,
-    "slAtrMult": 0.25,
-    "prominence": {
-      "prominenceRatio": 3.476084010755721,
-      "computed": true
-    },
-    "migration": {
-      "migrating": false,
-      "direction": null,
-      "distance": 0,
-      "currentPOC": null,
-      "pastPOC": null
-    },
-    "nakedPOC": {
-      "naked": false,
-      "priorPOC": null,
-      "tested": null,
-      "aligned": false
-    },
-    "multiTFPOC": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "multiTFFib": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "beMoved": true,
-    "tp1Hit": true,
-    "halfR": 1.2,
-    "result": "TP1+TP2",
-    "exitPrice": 167.13400174999998,
-    "rr": 1.85,
-    "exitTime": 1791466200,
-    "hoursHeld": 168
+    "exitTime": 1795801500,
+    "exitPrice": 667.42,
+    "result": "OPEN",
+    "rr": 2.15,
+    "hoursHeld": 50
   }
 ]
