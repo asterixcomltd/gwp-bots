@@ -1,6 +1,182 @@
 [
   {
     "symbol": "GBP/CAD",
+    "barTime": 1796421600,
+    "price": 1.84866,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 1.869478,
+    "zoneHigh": 1.8782240000000001,
+    "ts": "2026-12-05T01:23:07.744Z"
+  },
+  {
+    "symbol": "EUR/AUD",
+    "biasByTF": {
+      "M15": "NEUTRAL",
+      "M30": "BULLISH",
+      "H1": "NEUTRAL",
+      "H2": "BULLISH",
+      "H3": "BEARISH",
+      "H4": "NEUTRAL"
+    },
+    "bias30m": "BULLISH",
+    "bias2h": "BULLISH",
+    "bias15m": "NEUTRAL",
+    "fired": false,
+    "reason": "NO_4OF6_AGREEMENT",
+    "ts": "2026-12-05T01:22:43.735Z"
+  },
+  {
+    "symbol": "AUD/JPY",
+    "barTime": 1796421600,
+    "price": 105.78706,
+    "fired": false,
+    "reason": "FIB_618_EXCLUDED",
+    "ts": "2026-12-05T01:22:19.730Z"
+  },
+  {
+    "symbol": "EUR/GBP",
+    "barTime": 1796421600,
+    "price": 0.83374,
+    "fired": false,
+    "reason": "PATTERNS_0_OF_2",
+    "biasByTF": {
+      "M15": "BEARISH",
+      "M30": "BEARISH",
+      "H1": "BEARISH",
+      "H2": "BEARISH",
+      "H3": "BEARISH",
+      "H4": "BEARISH"
+    },
+    "bias30m": "BEARISH",
+    "bias2h": "BEARISH",
+    "bias15m": "BEARISH",
+    "voteTally": "6/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H1",
+      "H2",
+      "H3",
+      "H4"
+    ],
+    "htfAligned": true,
+    "confluenceScore": 1,
+    "confluenceLevel": "78.6%",
+    "confluencePivot": "VAH",
+    "patterns": [],
+    "absorptionVeto": false,
+    "ts": "2026-12-05T01:21:55.733Z"
+  },
+  {
+    "symbol": "EUR/JPY",
+    "barTime": 1796421600,
+    "price": 174.03242,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 174.925716,
+    "zoneHigh": 175.497828,
+    "ts": "2026-12-05T01:21:31.772Z"
+  },
+  {
+    "symbol": "USD/CHF",
+    "barTime": 1796421600,
+    "price": 0.85224,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 0.833832,
+    "zoneHigh": 0.839024,
+    "ts": "2026-12-05T01:21:07.727Z"
+  },
+  {
+    "symbol": "NZD/USD",
+    "barTime": 1796421600,
+    "price": 0.53802,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 0.546484,
+    "zoneHigh": 0.549922,
+    "ts": "2026-12-05T01:20:43.714Z"
+  },
+  {
+    "symbol": "USD/CAD",
+    "barTime": 1796421600,
+    "price": 1.42317,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 1.430306,
+    "zoneHigh": 1.434378,
+    "ts": "2026-12-05T01:20:19.693Z"
+  },
+  {
+    "symbol": "AUD/USD",
+    "barTime": 1796421600,
+    "price": 0.65832,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 0.666624,
+    "zoneHigh": 0.6703520000000001,
+    "ts": "2026-12-05T01:19:55.686Z"
+  },
+  {
+    "symbol": "GBP/JPY",
+    "biasByTF": {
+      "M15": "BULLISH",
+      "M30": "BULLISH",
+      "H1": "BEARISH",
+      "H2": "BEARISH",
+      "H3": "NEUTRAL",
+      "H4": "NEUTRAL"
+    },
+    "bias30m": "BULLISH",
+    "bias2h": "BEARISH",
+    "bias15m": "BULLISH",
+    "fired": false,
+    "reason": "NO_4OF6_AGREEMENT",
+    "ts": "2026-12-05T01:19:31.691Z"
+  },
+  {
+    "symbol": "USD/JPY",
+    "barTime": 1796421600,
+    "price": 160.693,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 159.030614,
+    "zoneHigh": 159.643248,
+    "ts": "2026-12-05T01:19:07.690Z"
+  },
+  {
+    "symbol": "GBP/USD",
+    "barTime": 1796421600,
+    "price": 1.299,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 1.307452,
+    "zoneHigh": 1.312636,
+    "ts": "2026-12-05T01:18:43.669Z"
+  },
+  {
+    "symbol": "EUR/USD",
+    "barTime": 1796421600,
+    "price": 1.08301,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 1.092216,
+    "zoneHigh": 1.096608,
+    "ts": "2026-12-05T01:18:19.645Z"
+  },
+  {
+    "symbol": "XAU/USD",
+    "barTime": 1796421600,
+    "price": 3790.51985,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 3499.851436,
+    "zoneHigh": 3573.223302,
+    "ts": "2026-12-05T01:17:55.677Z"
+  },
+  {
+    "symbol": "GBP/CAD",
     "barTime": 1796400000,
     "price": 1.84709,
     "fired": false,
@@ -22276,145 +22452,5 @@
     "fired": false,
     "reason": "NO_3OF4_AGREEMENT",
     "ts": "2026-10-25T01:35:25.237Z"
-  },
-  {
-    "symbol": "AUD/USD",
-    "barTime": 1792886400,
-    "price": 0.70317,
-    "fired": false,
-    "reason": "NOT_NEAR_ZONE",
-    "zoneLow": 0.692422,
-    "zoneHigh": 0.695284,
-    "ts": "2026-10-25T01:34:53.212Z"
-  },
-  {
-    "symbol": "GBP/JPY",
-    "biasD1": "BEARISH",
-    "bias30m": "NEUTRAL",
-    "bias2h": "NEUTRAL",
-    "bias15m": "BEARISH",
-    "fired": false,
-    "reason": "NO_3OF4_AGREEMENT",
-    "ts": "2026-10-25T01:34:21.207Z"
-  },
-  {
-    "symbol": "USD/JPY",
-    "biasD1": "BEARISH",
-    "bias30m": "BULLISH",
-    "bias2h": "BEARISH",
-    "bias15m": "BULLISH",
-    "fired": false,
-    "reason": "NO_3OF4_AGREEMENT",
-    "ts": "2026-10-25T01:33:49.201Z"
-  },
-  {
-    "symbol": "GBP/USD",
-    "biasD1": "NEUTRAL",
-    "bias30m": "BEARISH",
-    "bias2h": "BULLISH",
-    "bias15m": "BEARISH",
-    "fired": false,
-    "reason": "NO_3OF4_AGREEMENT",
-    "ts": "2026-10-25T01:33:17.183Z"
-  },
-  {
-    "symbol": "EUR/USD",
-    "biasD1": "BEARISH",
-    "bias30m": "BULLISH",
-    "bias2h": "NEUTRAL",
-    "bias15m": "BEARISH",
-    "fired": false,
-    "reason": "NO_3OF4_AGREEMENT",
-    "ts": "2026-10-25T01:32:45.172Z"
-  },
-  {
-    "symbol": "XAU/USD",
-    "barTime": 1792886400,
-    "price": 3993.67142,
-    "fired": false,
-    "reason": "NOT_NEAR_ZONE",
-    "zoneLow": 4120.055048,
-    "zoneHigh": 4168.131074,
-    "ts": "2026-10-25T01:32:13.162Z"
-  },
-  {
-    "symbol": "GBP/CAD",
-    "biasD1": "NEUTRAL",
-    "bias30m": "NEUTRAL",
-    "bias2h": "BEARISH",
-    "bias15m": "BEARISH",
-    "fired": false,
-    "reason": "NO_3OF4_AGREEMENT",
-    "ts": "2026-10-24T23:27:53.805Z"
-  },
-  {
-    "symbol": "EUR/AUD",
-    "barTime": 1792879200,
-    "price": 1.59286,
-    "fired": false,
-    "reason": "NOT_NEAR_ZONE",
-    "zoneLow": 1.6120079999999999,
-    "zoneHigh": 1.619214,
-    "ts": "2026-10-24T23:27:29.851Z"
-  },
-  {
-    "symbol": "AUD/JPY",
-    "barTime": 1792879200,
-    "price": 110.3382,
-    "fired": false,
-    "reason": "NOT_NEAR_ZONE",
-    "zoneLow": 109.187778,
-    "zoneHigh": 109.717466,
-    "ts": "2026-10-24T23:27:05.805Z"
-  },
-  {
-    "symbol": "EUR/GBP",
-    "biasD1": "BEARISH",
-    "bias30m": "BULLISH",
-    "bias2h": "BEARISH",
-    "bias15m": "BULLISH",
-    "fired": false,
-    "reason": "NO_3OF4_AGREEMENT",
-    "ts": "2026-10-24T23:26:41.792Z"
-  },
-  {
-    "symbol": "EUR/JPY",
-    "biasD1": "BEARISH",
-    "bias30m": "NEUTRAL",
-    "bias2h": "BEARISH",
-    "bias15m": "BULLISH",
-    "fired": false,
-    "reason": "NO_3OF4_AGREEMENT",
-    "ts": "2026-10-24T23:26:17.789Z"
-  },
-  {
-    "symbol": "USD/CHF",
-    "biasD1": "NEUTRAL",
-    "bias30m": "NEUTRAL",
-    "bias2h": "NEUTRAL",
-    "bias15m": "BULLISH",
-    "fired": false,
-    "reason": "NO_3OF4_AGREEMENT",
-    "ts": "2026-10-24T23:25:53.785Z"
-  },
-  {
-    "symbol": "NZD/USD",
-    "barTime": 1792879200,
-    "price": 0.56998,
-    "fired": false,
-    "reason": "NOT_NEAR_ZONE",
-    "zoneLow": 0.5595019999999999,
-    "zoneHigh": 0.562404,
-    "ts": "2026-10-24T23:25:29.770Z"
-  },
-  {
-    "symbol": "USD/CAD",
-    "biasD1": "NEUTRAL",
-    "bias30m": "BULLISH",
-    "bias2h": "BEARISH",
-    "bias15m": "NEUTRAL",
-    "fired": false,
-    "reason": "NO_3OF4_AGREEMENT",
-    "ts": "2026-10-24T23:25:05.788Z"
   }
 ]
