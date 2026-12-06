@@ -9,36 +9,36 @@
     here was chosen to hit a target win rate — see config.js header.
 
 ── SUMMARY ─────────────────────────────────────────────────────────
-  Total signals fired    : 11  (~1.17/week across all symbols)
-  Closed trades          : 10
-  Open (unrealised)      : 1
-  Win rate (all closed)  : 80.0%  (8W / 2L)
-  No-real-loss rate      : 90.0%  (9 no-loss / 1 real loss — excludes 1 breakeven scratches; this is NOT the same as "win rate")
-  Profit factor          : 8.00
-  Total R accumulated    : 7.00R
-  Avg win / avg loss     : +1.00R / -0.50R
-  Avg hours held         : 90h
+  Total signals fired    : 12  (~1.40/week across all symbols)
+  Closed trades          : 12
+  Open (unrealised)      : 0
+  Win rate (all closed)  : 83.3%  (10W / 2L)
+  No-real-loss rate      : 91.7%  (11 no-loss / 1 real loss — excludes 1 breakeven scratches; this is NOT the same as "win rate")
+  Profit factor          : 11.99
+  Total R accumulated    : 10.99R
+  Avg win / avg loss     : +1.20R / -0.50R
+  Avg hours held         : 92h
 
 ── OUTCOME BREAKDOWN ───────────────────────────────────────────────
-  TP1 reached (partial banked) : 6
-  TP2 reached (full target)    : 2
+  TP1 reached (partial banked) : 7
+  TP2 reached (full target)    : 3
     ..of which runner gave back to BE : 4
   SL hits                      : 1
   BE hits (never reached TP1)  : 1
-  Timeouts                     : 2
+  Timeouts                     : 3
 
 ── $ P&L SIMULATION (1.5% risk/trade + 0.1% slippage, $1000 start) ──
-  Final capital : $1081.18  (8.1% return)  |  Max drawdown: 1.6%
+  Final capital : $1148.17  (14.8% return)  |  Max drawdown: 1.6%
 
 ── TIMEFRAME VOTE BREAKDOWN ────────────────────────────────────────
   4/6 agreement: 8 signals
-  5/6 agreement: 3 signals
+  5/6 agreement: 4 signals
 
 ── BY SYMBOL ───────────────────────────────────────────────────────
   AAPL       2 trades | 50% WR | 1.29R total
   MSFT       1 trades | 100% WR | 1.05R total
   NVDA       0 trades — see funnel diagnostics below
-  AMZN       0 trades — see funnel diagnostics below
+  AMZN       1 trades | 100% WR | 1.57R total
   GOOGL      1 trades | 100% WR | 0.60R total
   META       1 trades | 100% WR | 0.60R total
   TSLA       0 trades — see funnel diagnostics below
@@ -50,129 +50,132 @@
   QQQ        1 trades | 0% WR | -1.00R total
   JPM        1 trades | 100% WR | 1.87R total
   V          0 trades — see funnel diagnostics below
-  MA         0 trades — see funnel diagnostics below
+  MA         1 trades | 100% WR | 2.42R total
   XOM        0 trades — see funnel diagnostics below
   DIA        0 trades — see funnel diagnostics below
 
 ── BY DIRECTION ────────────────────────────────────────────────────
   SELL   4 trades | 75% WR | 3.73R total
-  BUY    6 trades | 83% WR | 3.27R total
+  BUY    8 trades | 88% WR | 7.26R total
 
 ── BY CONFIDENCE TIER (drives RISK_TIER_MATRIX) ─────────────────────
   no-2H-confirm   6 trades | 83.3% WR | 1 SL | 3.93R total
-  2H-confirmed    4 trades | 75.0% WR | 0 SL | 3.07R total
+  2H-confirmed    6 trades | 83.3% WR | 0 SL | 7.06R total
 
 ── BY PIVOT (drives RISK_TIER_MATRIX) ───────────────────────────────
   VAH             2 trades | 50.0% WR | 0 SL | 1.29R total
-  VWAP            4 trades | 75.0% WR | 1 SL | 2.04R total
+  VWAP            5 trades | 80.0% WR | 1 SL | 3.61R total
   VAL             4 trades | 100.0% WR | 0 SL | 3.67R total
+  POC             1 trades | 100.0% WR | 0 SL | 2.42R total
 
 ── BY FIB LEVEL ──────────────────────────────────────────────────────
-  78.6%           10 trades | 80.0% WR | 1 SL | 7.00R total
+  78.6%           12 trades | 83.3% WR | 1 SL | 10.99R total
 
 ── BY VOTE TALLY (drives VOTE_STRENGTH_MULT) ────────────────────────
-  4-of-6          7 trades | 85.7% WR | 1 SL | 5.80R total
-  5-of-6          3 trades | 66.7% WR | 0 SL | 1.20R total
+  4-of-6          8 trades | 87.5% WR | 1 SL | 8.22R total
+  5-of-6          4 trades | 75.0% WR | 0 SL | 2.77R total
 
 ── BY MULTI-TF POC ALIGNMENT (POC pivot only) ───────────────────────
-  No closed POC-pivot trades yet on a run new enough to track this.
+  aligned (H3+H4)      1 trades | 100.0% WR | 0 SL | 2.42R total
 
 ── BY MULTI-TF FIB ALIGNMENT (all pivots — DUAL_MULTI_TF_GATE) ──────
-  aligned (H3+H4)      8 trades | 75.0% WR | 1 SL | 5.01R total
+  aligned (H3+H4)      10 trades | 80.0% WR | 1 SL | 9.00R total
   aligned (H3)         2 trades | 100.0% WR | 0 SL | 1.99R total
 
 ── FUNNEL DIAGNOSTICS (M15 ticks surviving each gate, per symbol) ───
   AAPL:
-    scanned=979  voteOk=658(bull=554/bear=104)  volatilityOk=658  structureOk=658
-    notOverExtended=658  nearZone=168  prominenceOk=57  confluenceOk=57  htf2hAligned=57  dualMultiTFOk=57
-    notInvalidated=57  cooldownOk=57  triggerOk=2  timingOk=0  driftOk=2  tp2RangeOk=2  opened=2
+    scanned=979  voteOk=694(bull=587/bear=107)  volatilityOk=694  structureOk=694
+    notOverExtended=694  nearZone=191  prominenceOk=103  confluenceOk=103  htf2hAligned=103  dualMultiTFOk=103
+    notInvalidated=103  cooldownOk=103  triggerOk=2  timingOk=0  driftOk=2  tp2RangeOk=2  opened=2
   MSFT:
-    scanned=864  voteOk=662(bull=232/bear=430)  volatilityOk=662  structureOk=662
+    scanned=864  voteOk=662(bull=102/bear=560)  volatilityOk=662  structureOk=662
     notOverExtended=662  nearZone=123  prominenceOk=59  confluenceOk=59  htf2hAligned=59  dualMultiTFOk=23
     notInvalidated=23  cooldownOk=23  triggerOk=1  timingOk=0  driftOk=1  tp2RangeOk=1  opened=1
   NVDA:
-    scanned=1039  voteOk=759(bull=138/bear=621)  volatilityOk=759  structureOk=759
-    notOverExtended=759  nearZone=17  prominenceOk=0  confluenceOk=0  htf2hAligned=0  dualMultiTFOk=0
-    notInvalidated=0  cooldownOk=0  triggerOk=0  timingOk=0  driftOk=0  tp2RangeOk=0  opened=0
+    scanned=1039  voteOk=732(bull=13/bear=719)  volatilityOk=732  structureOk=732
+    notOverExtended=732  nearZone=89  prominenceOk=34  confluenceOk=34  htf2hAligned=34  dualMultiTFOk=34
+    notInvalidated=34  cooldownOk=34  triggerOk=0  timingOk=0  driftOk=0  tp2RangeOk=0  opened=0
   AMZN:
-    scanned=1039  voteOk=697(bull=459/bear=238)  volatilityOk=697  structureOk=697
-    notOverExtended=697  nearZone=161  prominenceOk=70  confluenceOk=70  htf2hAligned=70  dualMultiTFOk=70
-    notInvalidated=70  cooldownOk=70  triggerOk=0  timingOk=0  driftOk=0  tp2RangeOk=0  opened=0
+    scanned=1015  voteOk=718(bull=498/bear=220)  volatilityOk=718  structureOk=718
+    notOverExtended=718  nearZone=179  prominenceOk=95  confluenceOk=95  htf2hAligned=95  dualMultiTFOk=95
+    notInvalidated=95  cooldownOk=95  triggerOk=1  timingOk=0  driftOk=1  tp2RangeOk=1  opened=1
   GOOGL:
-    scanned=898  voteOk=571(bull=15/bear=556)  volatilityOk=571  structureOk=571
-    notOverExtended=571  nearZone=114  prominenceOk=57  confluenceOk=57  htf2hAligned=57  dualMultiTFOk=57
-    notInvalidated=57  cooldownOk=57  triggerOk=1  timingOk=0  driftOk=1  tp2RangeOk=1  opened=1
+    scanned=926  voteOk=643(bull=123/bear=520)  volatilityOk=643  structureOk=643
+    notOverExtended=643  nearZone=126  prominenceOk=65  confluenceOk=65  htf2hAligned=65  dualMultiTFOk=65
+    notInvalidated=65  cooldownOk=65  triggerOk=1  timingOk=0  driftOk=1  tp2RangeOk=1  opened=1
   META:
-    scanned=990  voteOk=642(bull=107/bear=535)  volatilityOk=642  structureOk=642
-    notOverExtended=642  nearZone=171  prominenceOk=63  confluenceOk=63  htf2hAligned=63  dualMultiTFOk=63
+    scanned=990  voteOk=730(bull=199/bear=531)  volatilityOk=730  structureOk=730
+    notOverExtended=730  nearZone=167  prominenceOk=63  confluenceOk=63  htf2hAligned=63  dualMultiTFOk=63
     notInvalidated=63  cooldownOk=63  triggerOk=1  timingOk=0  driftOk=1  tp2RangeOk=1  opened=1
   TSLA:
-    scanned=1039  voteOk=547(bull=377/bear=170)  volatilityOk=547  structureOk=547
-    notOverExtended=547  nearZone=136  prominenceOk=40  confluenceOk=40  htf2hAligned=40  dualMultiTFOk=40
-    notInvalidated=40  cooldownOk=40  triggerOk=0  timingOk=0  driftOk=0  tp2RangeOk=0  opened=0
+    scanned=1039  voteOk=552(bull=396/bear=156)  volatilityOk=552  structureOk=552
+    notOverExtended=552  nearZone=113  prominenceOk=17  confluenceOk=17  htf2hAligned=17  dualMultiTFOk=17
+    notInvalidated=17  cooldownOk=17  triggerOk=0  timingOk=0  driftOk=0  tp2RangeOk=0  opened=0
   AMD:
-    scanned=1039  voteOk=840(bull=330/bear=510)  volatilityOk=840  structureOk=840
-    notOverExtended=840  nearZone=101  prominenceOk=33  confluenceOk=33  htf2hAligned=33  dualMultiTFOk=33
+    scanned=1039  voteOk=821(bull=226/bear=595)  volatilityOk=821  structureOk=821
+    notOverExtended=821  nearZone=109  prominenceOk=33  confluenceOk=33  htf2hAligned=33  dualMultiTFOk=33
     notInvalidated=33  cooldownOk=33  triggerOk=0  timingOk=0  driftOk=0  tp2RangeOk=0  opened=0
   NFLX:
-    scanned=1032  voteOk=791(bull=48/bear=743)  volatilityOk=791  structureOk=791
-    notOverExtended=791  nearZone=121  prominenceOk=21  confluenceOk=21  htf2hAligned=21  dualMultiTFOk=21
+    scanned=1032  voteOk=720(bull=48/bear=672)  volatilityOk=720  structureOk=720
+    notOverExtended=720  nearZone=147  prominenceOk=21  confluenceOk=21  htf2hAligned=21  dualMultiTFOk=21
     notInvalidated=21  cooldownOk=21  triggerOk=1  timingOk=0  driftOk=1  tp2RangeOk=1  opened=1
   AVGO:
-    scanned=1039  voteOk=708(bull=220/bear=488)  volatilityOk=708  structureOk=708
-    notOverExtended=708  nearZone=127  prominenceOk=56  confluenceOk=56  htf2hAligned=56  dualMultiTFOk=39
+    scanned=1039  voteOk=602(bull=134/bear=468)  volatilityOk=602  structureOk=602
+    notOverExtended=602  nearZone=112  prominenceOk=56  confluenceOk=56  htf2hAligned=56  dualMultiTFOk=39
     notInvalidated=39  cooldownOk=39  triggerOk=0  timingOk=0  driftOk=0  tp2RangeOk=0  opened=0
   SPCX:
-    scanned=1039  voteOk=716(bull=197/bear=519)  volatilityOk=716  structureOk=716
-    notOverExtended=716  nearZone=162  prominenceOk=41  confluenceOk=41  htf2hAligned=41  dualMultiTFOk=30
+    scanned=1039  voteOk=682(bull=163/bear=519)  volatilityOk=682  structureOk=682
+    notOverExtended=682  nearZone=147  prominenceOk=41  confluenceOk=41  htf2hAligned=41  dualMultiTFOk=30
     notInvalidated=30  cooldownOk=30  triggerOk=0  timingOk=0  driftOk=0  tp2RangeOk=0  opened=0
   SPY:
-    scanned=992  voteOk=712(bull=279/bear=433)  volatilityOk=712  structureOk=712
-    notOverExtended=712  nearZone=168  prominenceOk=78  confluenceOk=78  htf2hAligned=78  dualMultiTFOk=75
+    scanned=992  voteOk=694(bull=261/bear=433)  volatilityOk=694  structureOk=694
+    notOverExtended=694  nearZone=168  prominenceOk=78  confluenceOk=78  htf2hAligned=78  dualMultiTFOk=75
     notInvalidated=75  cooldownOk=75  triggerOk=2  timingOk=0  driftOk=2  tp2RangeOk=2  opened=2
   QQQ:
-    scanned=1012  voteOk=783(bull=142/bear=641)  volatilityOk=783  structureOk=783
-    notOverExtended=783  nearZone=111  prominenceOk=9  confluenceOk=9  htf2hAligned=9  dualMultiTFOk=9
+    scanned=1012  voteOk=742(bull=98/bear=644)  volatilityOk=742  structureOk=742
+    notOverExtended=742  nearZone=116  prominenceOk=9  confluenceOk=9  htf2hAligned=9  dualMultiTFOk=9
     notInvalidated=9  cooldownOk=9  triggerOk=1  timingOk=0  driftOk=1  tp2RangeOk=1  opened=1
   JPM:
-    scanned=858  voteOk=606(bull=230/bear=376)  volatilityOk=606  structureOk=606
-    notOverExtended=606  nearZone=214  prominenceOk=33  confluenceOk=33  htf2hAligned=13  dualMultiTFOk=13
+    scanned=858  voteOk=556(bull=230/bear=326)  volatilityOk=556  structureOk=556
+    notOverExtended=556  nearZone=222  prominenceOk=33  confluenceOk=33  htf2hAligned=13  dualMultiTFOk=13
     notInvalidated=13  cooldownOk=13  triggerOk=1  timingOk=0  driftOk=1  tp2RangeOk=1  opened=1
   V:
-    scanned=1039  voteOk=811(bull=723/bear=88)  volatilityOk=811  structureOk=811
-    notOverExtended=811  nearZone=47  prominenceOk=27  confluenceOk=27  htf2hAligned=27  dualMultiTFOk=19
-    notInvalidated=19  cooldownOk=19  triggerOk=0  timingOk=0  driftOk=0  tp2RangeOk=0  opened=0
+    scanned=1039  voteOk=823(bull=783/bear=40)  volatilityOk=823  structureOk=823
+    notOverExtended=823  nearZone=40  prominenceOk=24  confluenceOk=24  htf2hAligned=24  dualMultiTFOk=16
+    notInvalidated=16  cooldownOk=16  triggerOk=0  timingOk=0  driftOk=0  tp2RangeOk=0  opened=0
   MA:
-    scanned=1004  voteOk=775(bull=669/bear=106)  volatilityOk=775  structureOk=775
-    notOverExtended=775  nearZone=34  prominenceOk=3  confluenceOk=3  htf2hAligned=3  dualMultiTFOk=3
+    scanned=899  voteOk=709(bull=643/bear=66)  volatilityOk=709  structureOk=709
+    notOverExtended=709  nearZone=27  prominenceOk=3  confluenceOk=3  htf2hAligned=3  dualMultiTFOk=3
     notInvalidated=3  cooldownOk=3  triggerOk=1  timingOk=0  driftOk=1  tp2RangeOk=1  opened=1
   XOM:
-    scanned=1039  voteOk=930(bull=526/bear=404)  volatilityOk=930  structureOk=930
-    notOverExtended=930  nearZone=61  prominenceOk=53  confluenceOk=53  htf2hAligned=53  dualMultiTFOk=53
-    notInvalidated=53  cooldownOk=53  triggerOk=0  timingOk=0  driftOk=0  tp2RangeOk=0  opened=0
+    scanned=1039  voteOk=810(bull=399/bear=411)  volatilityOk=810  structureOk=810
+    notOverExtended=810  nearZone=23  prominenceOk=22  confluenceOk=22  htf2hAligned=22  dualMultiTFOk=22
+    notInvalidated=22  cooldownOk=22  triggerOk=0  timingOk=0  driftOk=0  tp2RangeOk=0  opened=0
   DIA:
-    scanned=1039  voteOk=807(bull=402/bear=405)  volatilityOk=807  structureOk=807
-    notOverExtended=807  nearZone=159  prominenceOk=94  confluenceOk=94  htf2hAligned=94  dualMultiTFOk=94
-    notInvalidated=94  cooldownOk=94  triggerOk=2  timingOk=0  driftOk=2  tp2RangeOk=0  opened=0
+    scanned=1039  voteOk=701(bull=402/bear=299)  volatilityOk=701  structureOk=701
+    notOverExtended=701  nearZone=139  prominenceOk=86  confluenceOk=86  htf2hAligned=86  dualMultiTFOk=86
+    notInvalidated=86  cooldownOk=86  triggerOk=2  timingOk=0  driftOk=2  tp2RangeOk=0  opened=0
 
 ── PATTERN FREQUENCY ───────────────────────────────────────────────
-  CLOSE_REJECTION      8x
+  CLOSE_REJECTION      9x
   ENGULFING            7x
-  LIQUIDITY_SWEEP      3x
-  PIN_BAR              3x
-  POC_RECLAIM          3x
+  LIQUIDITY_SWEEP      5x
+  PIN_BAR              4x
+  POC_RECLAIM          2x
   VAH_VAL_RECLAIM      1x
 
 ── RECENT TRADES (last 20) ─────────────────────────────────────────
   ✅ 2026-11-20 17:15 | AAPL SELL | TP1+TP2 | +1.29R | 4/6 | CLOSE_REJECTION
   ❌ 2026-11-23 15:45 | AAPL SELL | BE | 0R | 5/6 | VAH_VAL_RECLAIM+ENGULFING+LIQUIDITY_SWEEP
   ✅ 2026-10-19 15:15 | MSFT SELL | TIMEOUT | +1.05R | 4/6 | PIN_BAR+ENGULFING
-  ✅ 2026-10-07 17:15 | GOOGL BUY | TP1+BE | +0.6R | 4/6 | POC_RECLAIM+ENGULFING
+  ✅ 2026-12-01 14:45 | AMZN BUY | TP1+TP2 | +1.57R | 5/6 | CLOSE_REJECTION+LIQUIDITY_SWEEP
+  ✅ 2026-10-08 17:45 | GOOGL BUY | TP1+BE | +0.6R | 4/6 | PIN_BAR+ENGULFING+LIQUIDITY_SWEEP
   ✅ 2026-10-13 14:15 | META BUY | TP1+BE | +0.6R | 4/6 | POC_RECLAIM+ENGULFING+CLOSE_REJECTION+LIQUIDITY_SWEEP
   ✅ 2026-10-16 18:15 | NFLX SELL | TP1+TP2 | +1.39R | 4/6 | CLOSE_REJECTION
   ✅ 2026-10-21 15:15 | SPY BUY | TP1+BE | +0.6R | 5/6 | ENGULFING+CLOSE_REJECTION
   ✅ 2026-10-29 13:45 | SPY BUY | TP1+BE | +0.6R | 5/6 | PIN_BAR+CLOSE_REJECTION
   ❌ 2026-10-28 19:45 | QQQ BUY | SL | -1R | 4/6 | PIN_BAR+CLOSE_REJECTION
   ✅ 2026-10-22 13:45 | JPM BUY | TIMEOUT | +1.87R | 4/6 | POC_RECLAIM+ENGULFING+CLOSE_REJECTION+LIQUIDITY_SWEEP
+  ✅ 2026-11-25 15:30 | MA BUY | TIMEOUT | +2.42R | 4/6 | ENGULFING+CLOSE_REJECTION
 
 ═══════════════════════════════════════════════════════════════════
