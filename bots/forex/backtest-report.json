@@ -1,138 +1,6 @@
 [
   {
     "symbol": "XAU/USD",
-    "direction": "SELL",
-    "entryTime": 1765239300,
-    "entryPrice": 4214.08046984,
-    "slPrice": 4214.08046984,
-    "tp1Price": 4145.52214,
-    "tp2Price": 4022.9067,
-    "origSlPrice": 4268.2791472203235,
-    "rr1": 1.26,
-    "rr2": 3.53,
-    "patterns": [
-      "ENGULFING",
-      "LIQUIDITY_SWEEP"
-    ],
-    "pivot": "VWAP",
-    "fibPct": "78.6%",
-    "voteTally": "4/6",
-    "agreeing": [
-      "M15",
-      "M30",
-      "H1",
-      "H3"
-    ],
-    "voteTotal": 6,
-    "structLabel": "H2",
-    "confluenceScore": 2,
-    "td9Confirms": false,
-    "slAtrMult": 0.25,
-    "prominence": {
-      "prominenceRatio": 1.4162099427153985,
-      "computed": true
-    },
-    "migration": {
-      "migrating": true,
-      "direction": "UP",
-      "distance": 87.1226999999999,
-      "currentPOC": 4073.0726999999997,
-      "pastPOC": 3985.95
-    },
-    "nakedPOC": {
-      "naked": false,
-      "priorPOC": null,
-      "tested": null,
-      "aligned": false
-    },
-    "multiTFPOC": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H4"
-      ]
-    },
-    "multiTFFib": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "beMoved": true,
-    "result": "BE",
-    "exitPrice": 4214.08046984,
-    "rr": 0,
-    "exitTime": 1765295100,
-    "hoursHeld": 16
-  },
-  {
-    "symbol": "XAU/USD",
-    "direction": "SELL",
-    "entryTime": 1765377900,
-    "entryPrice": 4214.08046984,
-    "slPrice": 4268.4315827421615,
-    "tp1Price": 4145.52214,
-    "tp2Price": 4026.0558792,
-    "origSlPrice": 4268.4315827421615,
-    "rr1": 1.26,
-    "rr2": 3.46,
-    "patterns": [
-      "ENGULFING",
-      "LIQUIDITY_SWEEP"
-    ],
-    "pivot": "VWAP",
-    "fibPct": "78.6%",
-    "voteTally": "4/6",
-    "agreeing": [
-      "M15",
-      "M30",
-      "H1",
-      "H3"
-    ],
-    "voteTotal": 6,
-    "structLabel": "H2",
-    "confluenceScore": 1,
-    "td9Confirms": false,
-    "slAtrMult": 0.25,
-    "prominence": {
-      "prominenceRatio": 3.3319916163128624,
-      "computed": true
-    },
-    "migration": {
-      "migrating": true,
-      "direction": "UP",
-      "distance": 208.18038479999996,
-      "currentPOC": 4194.1303848,
-      "pastPOC": 3985.95
-    },
-    "nakedPOC": {
-      "naked": false,
-      "priorPOC": null,
-      "tested": null,
-      "aligned": false
-    },
-    "multiTFPOC": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "multiTFFib": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "result": "SL",
-    "exitPrice": 4268.4315827421615,
-    "rr": -1,
-    "exitTime": 1765471500,
-    "hoursHeld": 26
-  },
-  {
-    "symbol": "XAU/USD",
     "direction": "BUY",
     "entryTime": 1767570300,
     "entryPrice": 4337.21593932,
@@ -172,9 +40,9 @@
       "pastPOC": 4194.1303848
     },
     "nakedPOC": {
-      "naked": true,
-      "priorPOC": 3985.95,
-      "tested": false,
+      "naked": false,
+      "priorPOC": null,
+      "tested": null,
       "aligned": false
     },
     "multiTFPOC": {
@@ -2299,11 +2167,11 @@
         "H4"
       ]
     },
-    "exitTime": 1795962600,
-    "exitPrice": 1.30982,
-    "result": "OPEN",
-    "rr": 0.05,
-    "hoursHeld": 54
+    "result": "EARLY_TIMEOUT",
+    "exitPrice": 1.30766,
+    "rr": -0.2,
+    "exitTime": 1796020200,
+    "hoursHeld": 70
   },
   {
     "symbol": "USD/JPY",
@@ -3355,8 +3223,8 @@
     },
     "nakedPOC": {
       "naked": false,
-      "priorPOC": 1.40155095,
-      "tested": true,
+      "priorPOC": null,
+      "tested": null,
       "aligned": false
     },
     "multiTFPOC": {
@@ -3759,11 +3627,11 @@
       "computed": true
     },
     "migration": {
-      "migrating": true,
-      "direction": "UP",
-      "distance": 0.011064278599999922,
-      "currentPOC": 0.57731403585,
-      "pastPOC": 0.56624975725
+      "migrating": false,
+      "direction": null,
+      "distance": 0,
+      "currentPOC": null,
+      "pastPOC": null
     },
     "nakedPOC": {
       "naked": false,
@@ -3832,8 +3700,8 @@
     },
     "nakedPOC": {
       "naked": false,
-      "priorPOC": 0.57267274525,
-      "tested": true,
+      "priorPOC": null,
+      "tested": null,
       "aligned": false
     },
     "multiTFPOC": {
@@ -4373,8 +4241,8 @@
     },
     "nakedPOC": {
       "naked": false,
-      "priorPOC": 0.79745576,
-      "tested": true,
+      "priorPOC": null,
+      "tested": null,
       "aligned": false
     },
     "multiTFPOC": {
@@ -5676,8 +5544,8 @@
     },
     "nakedPOC": {
       "naked": false,
-      "priorPOC": 0.86900838495,
-      "tested": true,
+      "priorPOC": null,
+      "tested": null,
       "aligned": false
     },
     "multiTFPOC": {
@@ -6671,11 +6539,156 @@
     "beMoved": true,
     "tp1Hit": true,
     "halfR": 1.2,
-    "exitTime": 1795963500,
-    "exitPrice": 0.8348,
-    "result": "OPEN",
+    "result": "TP1+TP2",
+    "exitPrice": 0.8340888000000001,
+    "rr": 1.6,
+    "exitTime": 1795979700,
+    "hoursHeld": 44
+  },
+  {
+    "symbol": "EUR/GBP",
+    "direction": "SELL",
+    "entryTime": 1795981500,
+    "entryPrice": 0.83746898,
+    "slPrice": 0.83746898,
+    "tp1Price": 0.8347206399238736,
+    "tp2Price": 0.8337039500000001,
+    "origSlPrice": 0.8397592633967721,
+    "rr1": 1.2,
+    "rr2": 1.64,
+    "patterns": [
+      "POC_RECLAIM",
+      "PIN_BAR",
+      "CLOSE_REJECTION",
+      "LIQUIDITY_SWEEP"
+    ],
+    "pivot": "VAH",
+    "fibPct": "78.6%",
+    "voteTally": "5/6",
+    "agreeing": [
+      "M30",
+      "H1",
+      "H2",
+      "H3",
+      "H4"
+    ],
+    "voteTotal": 6,
+    "structLabel": "H2",
+    "confluenceScore": 2,
+    "td9Confirms": false,
+    "slAtrMult": 0.25,
+    "prominence": {
+      "prominenceRatio": 2.1163793103448674,
+      "computed": true
+    },
+    "migration": {
+      "migrating": false,
+      "direction": null,
+      "distance": 0.00008540000000001324,
+      "currentPOC": 0.83477515,
+      "pastPOC": 0.83468975
+    },
+    "nakedPOC": {
+      "naked": true,
+      "priorPOC": 0.857612,
+      "tested": false,
+      "aligned": false
+    },
+    "multiTFPOC": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "multiTFFib": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "beMoved": true,
+    "tp1Hit": true,
+    "halfR": 1.2,
+    "result": "TP1+TP2",
+    "exitPrice": 0.8337039500000001,
+    "rr": 1.42,
+    "exitTime": 1796199300,
+    "hoursHeld": 61
+  },
+  {
+    "symbol": "EUR/GBP",
+    "direction": "SELL",
+    "entryTime": 1796391900,
+    "entryPrice": 0.83746898,
+    "slPrice": 0.83746898,
+    "tp1Price": 0.8348411581937588,
+    "tp2Price": 0.8339187,
+    "origSlPrice": 0.839658831505201,
+    "rr1": 1.2,
+    "rr2": 1.62,
+    "patterns": [
+      "POC_RECLAIM",
+      "PIN_BAR",
+      "CLOSE_REJECTION",
+      "LIQUIDITY_SWEEP"
+    ],
+    "pivot": "VAH",
+    "fibPct": "78.6%",
+    "voteTally": "6/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H1",
+      "H2",
+      "H3",
+      "H4"
+    ],
+    "voteTotal": 6,
+    "structLabel": "H2",
+    "confluenceScore": 1,
+    "td9Confirms": false,
+    "slAtrMult": 0.25,
+    "prominence": {
+      "prominenceRatio": 1.8309920983319006,
+      "computed": true
+    },
+    "migration": {
+      "migrating": false,
+      "direction": null,
+      "distance": 0.00016015000000002555,
+      "currentPOC": 0.8347909,
+      "pastPOC": 0.83463075
+    },
+    "nakedPOC": {
+      "naked": true,
+      "priorPOC": 0.8576044,
+      "tested": false,
+      "aligned": false
+    },
+    "multiTFPOC": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "multiTFFib": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "beMoved": true,
+    "tp1Hit": true,
+    "halfR": 1.2,
+    "result": "TP1+TP2",
+    "exitPrice": 0.8339187,
     "rr": 1.41,
-    "hoursHeld": 39
+    "exitTime": 1796392800,
+    "hoursHeld": 0
   },
   {
     "symbol": "AUD/JPY",
@@ -6986,11 +6999,11 @@
       "computed": true
     },
     "migration": {
-      "migrating": true,
-      "direction": "UP",
-      "distance": 0.002209349999999999,
-      "currentPOC": 1.78142325,
-      "pastPOC": 1.7792139
+      "migrating": false,
+      "direction": null,
+      "distance": 0,
+      "currentPOC": null,
+      "pastPOC": null
     },
     "nakedPOC": {
       "naked": false,
@@ -7968,8 +7981,8 @@
     },
     "nakedPOC": {
       "naked": false,
-      "priorPOC": 1.86863025,
-      "tested": true,
+      "priorPOC": null,
+      "tested": null,
       "aligned": false
     },
     "multiTFPOC": {
