@@ -1,74 +1,6 @@
 [
   {
     "symbol": "ETH-USDT",
-    "direction": "SELL",
-    "entryTime": 1765100700,
-    "entryPrice": 3108.30624,
-    "slPrice": 3108.30624,
-    "tp1Price": 2931.89,
-    "tp2Price": 2892.3374999999996,
-    "origSlPrice": 3247.683569341408,
-    "rr1": 1.27,
-    "rr2": 1.55,
-    "patterns": [
-      "POC_RECLAIM",
-      "ENGULFING"
-    ],
-    "pivot": "VWAP",
-    "fibPct": "78.6%",
-    "voteTally": "4/6",
-    "agreeing": [
-      "M15",
-      "M30",
-      "H1",
-      "H4"
-    ],
-    "voteTotal": 6,
-    "structLabel": "H2",
-    "confluenceScore": 2,
-    "td9Confirms": false,
-    "slAtrMult": 0.25,
-    "prominence": {
-      "prominenceRatio": 1.657911335483433,
-      "computed": true
-    },
-    "migration": {
-      "migrating": true,
-      "direction": "DOWN",
-      "distance": -841.4230000000002,
-      "currentPOC": 3038.9925,
-      "pastPOC": 3880.4155
-    },
-    "nakedPOC": {
-      "naked": false,
-      "priorPOC": null,
-      "tested": null,
-      "aligned": false
-    },
-    "multiTFPOC": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3"
-      ]
-    },
-    "multiTFFib": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "beMoved": true,
-    "tp1Hit": true,
-    "halfR": 1.27,
-    "result": "TP1+BE",
-    "exitPrice": 3108.30624,
-    "rr": 0.64,
-    "exitTime": 1765128600,
-    "hoursHeld": 8
-  },
-  {
-    "symbol": "ETH-USDT",
     "direction": "BUY",
     "entryTime": 1766972700,
     "entryPrice": 2878.27692,
@@ -810,73 +742,6 @@
     "rr": 0.61,
     "exitTime": 1784828700,
     "hoursHeld": 69
-  },
-  {
-    "symbol": "BTC-USDT",
-    "direction": "SELL",
-    "entryTime": 1765118700,
-    "entryPrice": 91262.416,
-    "slPrice": 91262.416,
-    "tp1Price": 87399.7,
-    "tp2Price": 84042.855,
-    "origSlPrice": 94300.21510148737,
-    "rr1": 1.27,
-    "rr2": 2.38,
-    "patterns": [
-      "ENGULFING",
-      "CLOSE_REJECTION"
-    ],
-    "pivot": "VWAP",
-    "fibPct": "78.6%",
-    "voteTally": "4/6",
-    "agreeing": [
-      "M15",
-      "M30",
-      "H1",
-      "H3"
-    ],
-    "voteTotal": 6,
-    "structLabel": "H2",
-    "confluenceScore": 2,
-    "td9Confirms": false,
-    "slAtrMult": 0.25,
-    "prominence": {
-      "prominenceRatio": 2.3440845761079165,
-      "computed": true
-    },
-    "migration": {
-      "migrating": true,
-      "direction": "DOWN",
-      "distance": -12495.544999999998,
-      "currentPOC": 90835.165,
-      "pastPOC": 103330.70999999999
-    },
-    "nakedPOC": {
-      "naked": false,
-      "priorPOC": null,
-      "tested": null,
-      "aligned": false
-    },
-    "multiTFPOC": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "multiTFFib": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "beMoved": true,
-    "result": "BE",
-    "exitPrice": 91262.416,
-    "rr": 0,
-    "exitTime": 1765128600,
-    "hoursHeld": 3
   },
   {
     "symbol": "BTC-USDT",
@@ -3249,73 +3114,6 @@
   {
     "symbol": "BNB-USDT",
     "direction": "SELL",
-    "entryTime": 1765007100,
-    "entryPrice": 898.883514,
-    "slPrice": 898.883514,
-    "tp1Price": 859.5445,
-    "tp2Price": 843.58605,
-    "origSlPrice": 930.5558884347981,
-    "rr1": 1.24,
-    "rr2": 1.75,
-    "patterns": [
-      "PIN_BAR",
-      "ENGULFING",
-      "LIQUIDITY_SWEEP"
-    ],
-    "pivot": "VWAP",
-    "fibPct": "78.6%",
-    "voteTally": "4/6",
-    "agreeing": [
-      "M15",
-      "M30",
-      "H1",
-      "H4"
-    ],
-    "voteTotal": 6,
-    "structLabel": "H2",
-    "confluenceScore": 2,
-    "td9Confirms": false,
-    "slAtrMult": 0.25,
-    "prominence": {
-      "prominenceRatio": 2.4800114545273027,
-      "computed": true
-    },
-    "migration": {
-      "migrating": false,
-      "direction": null,
-      "distance": 0.9103049999998802,
-      "currentPOC": 992.2534499999999,
-      "pastPOC": 991.343145
-    },
-    "nakedPOC": {
-      "naked": false,
-      "priorPOC": null,
-      "tested": null,
-      "aligned": false
-    },
-    "multiTFPOC": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H4"
-      ]
-    },
-    "multiTFFib": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "beMoved": true,
-    "result": "BE",
-    "exitPrice": 898.883514,
-    "rr": 0,
-    "exitTime": 1765127700,
-    "hoursHeld": 34
-  },
-  {
-    "symbol": "BNB-USDT",
-    "direction": "SELL",
     "entryTime": 1765478700,
     "entryPrice": 901.302142,
     "slPrice": 901.302142,
@@ -3920,6 +3718,72 @@
     "rr": 0,
     "exitTime": 1791141300,
     "hoursHeld": 43
+  },
+  {
+    "symbol": "DOT-USDT",
+    "direction": "BUY",
+    "entryTime": 1796107500,
+    "entryPrice": 0.6501528,
+    "slPrice": 0.6501528,
+    "tp1Price": 0.6974,
+    "tp2Price": 0.9525549999999999,
+    "origSlPrice": 0.6119532742410959,
+    "rr1": 1.24,
+    "rr2": 7.92,
+    "patterns": [
+      "PIN_BAR",
+      "LIQUIDITY_SWEEP"
+    ],
+    "pivot": "VWAP",
+    "fibPct": "78.6%",
+    "voteTally": "4/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H1",
+      "H3"
+    ],
+    "voteTotal": 6,
+    "structLabel": "H2",
+    "confluenceScore": 1,
+    "td9Confirms": false,
+    "slAtrMult": 0.25,
+    "prominence": {
+      "prominenceRatio": 1.2209679517727643,
+      "computed": true
+    },
+    "migration": {
+      "migrating": true,
+      "direction": "DOWN",
+      "distance": -0.516409,
+      "currentPOC": 0.664729,
+      "pastPOC": 1.181138
+    },
+    "nakedPOC": {
+      "naked": false,
+      "priorPOC": 1.1813465,
+      "tested": true,
+      "aligned": false
+    },
+    "multiTFPOC": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3"
+      ]
+    },
+    "multiTFFib": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "beMoved": true,
+    "result": "BE",
+    "exitPrice": 0.6501528,
+    "rr": 0,
+    "exitTime": 1796274900,
+    "hoursHeld": 47
   },
   {
     "symbol": "LTC-USDT",
@@ -6778,6 +6642,73 @@
     "rr": 0.78,
     "exitTime": 1789124400,
     "hoursHeld": 200
+  },
+  {
+    "symbol": "OP-USDT",
+    "direction": "BUY",
+    "entryTime": 1796089500,
+    "entryPrice": 0.0695644,
+    "slPrice": 0.0695644,
+    "tp1Price": 0.0766,
+    "tp2Price": 0.11035299999999999,
+    "origSlPrice": 0.06395579641894908,
+    "rr1": 1.25,
+    "rr2": 7.27,
+    "patterns": [
+      "POC_RECLAIM",
+      "ENGULFING"
+    ],
+    "pivot": "VWAP",
+    "fibPct": "78.6%",
+    "voteTally": "4/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H1",
+      "H3"
+    ],
+    "voteTotal": 6,
+    "structLabel": "H2",
+    "confluenceScore": 2,
+    "td9Confirms": false,
+    "slAtrMult": 0.25,
+    "prominence": {
+      "prominenceRatio": 5.967443861993441,
+      "computed": true
+    },
+    "migration": {
+      "migrating": true,
+      "direction": "DOWN",
+      "distance": -0.0649445,
+      "currentPOC": 0.071083,
+      "pastPOC": 0.1360275
+    },
+    "nakedPOC": {
+      "naked": true,
+      "priorPOC": 0.136911,
+      "tested": false,
+      "aligned": false
+    },
+    "multiTFPOC": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "multiTFFib": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "beMoved": true,
+    "result": "BE",
+    "exitPrice": 0.0695644,
+    "rr": 0,
+    "exitTime": 1796290200,
+    "hoursHeld": 56
   },
   {
     "symbol": "SUI-USDT",
