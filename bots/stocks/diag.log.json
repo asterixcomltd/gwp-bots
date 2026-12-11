@@ -1,6 +1,225 @@
 [
   {
     "symbol": "DIA",
+    "barTime": 1796999400,
+    "price": 494.55,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 500.26799,
+    "zoneHigh": 507.22398999999996,
+    "ts": "2026-12-11T18:08:18.934Z"
+  },
+  {
+    "symbol": "XOM",
+    "barTime": 1796999400,
+    "price": 152.54,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 160.52599940000002,
+    "zoneHigh": 163.2779992,
+    "ts": "2026-12-11T18:07:54.927Z"
+  },
+  {
+    "symbol": "MA",
+    "biasByTF": {
+      "M15": "NEUTRAL",
+      "M30": "NEUTRAL",
+      "H1": "NEUTRAL",
+      "H2": "BULLISH",
+      "H3": "BULLISH",
+      "H4": "BULLISH"
+    },
+    "bias30m": "NEUTRAL",
+    "bias2h": "BULLISH",
+    "bias15m": "NEUTRAL",
+    "fired": false,
+    "reason": "NO_4OF6_AGREEMENT",
+    "ts": "2026-12-11T18:07:30.940Z"
+  },
+  {
+    "symbol": "V",
+    "barTime": 1796999400,
+    "price": 431.81,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 409.238,
+    "zoneHigh": 417.286,
+    "ts": "2026-12-11T18:07:06.932Z"
+  },
+  {
+    "symbol": "JPM",
+    "barTime": 1796999400,
+    "price": 306.12,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 318.392,
+    "zoneHigh": 324.151,
+    "ts": "2026-12-11T18:06:43.034Z"
+  },
+  {
+    "symbol": "QQQ",
+    "barTime": 1796999400,
+    "price": 643.57,
+    "fired": false,
+    "reason": "POC_NO2H_GATED",
+    "ts": "2026-12-11T18:06:19.022Z"
+  },
+  {
+    "symbol": "SPY",
+    "biasByTF": {
+      "M15": "NEUTRAL",
+      "M30": "NEUTRAL",
+      "H1": "BEARISH",
+      "H2": "BEARISH",
+      "H3": "NEUTRAL",
+      "H4": "BEARISH"
+    },
+    "bias30m": "NEUTRAL",
+    "bias2h": "BEARISH",
+    "bias15m": "NEUTRAL",
+    "fired": false,
+    "reason": "NO_4OF6_AGREEMENT",
+    "ts": "2026-12-11T18:05:54.995Z"
+  },
+  {
+    "symbol": "SPCX",
+    "barTime": 1796999400,
+    "price": 141.65,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 119.001998,
+    "zoneHigh": 125.073996,
+    "ts": "2026-12-11T18:05:31.038Z"
+  },
+  {
+    "symbol": "AVGO",
+    "biasByTF": {
+      "M15": "BULLISH",
+      "M30": "BULLISH",
+      "H1": "NEUTRAL",
+      "H2": "NEUTRAL",
+      "H3": "NEUTRAL",
+      "H4": "BEARISH"
+    },
+    "bias30m": "BULLISH",
+    "bias2h": "NEUTRAL",
+    "bias15m": "BULLISH",
+    "fired": false,
+    "reason": "NO_4OF6_AGREEMENT",
+    "ts": "2026-12-11T18:05:06.958Z"
+  },
+  {
+    "symbol": "NFLX",
+    "barTime": 1796999400,
+    "price": 60.9,
+    "fired": false,
+    "reason": "NO_CONFLUENCE",
+    "ts": "2026-12-11T18:04:42.867Z"
+  },
+  {
+    "symbol": "AMD",
+    "barTime": 1796999400,
+    "price": 422.575,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 443.833994,
+    "zoneHigh": 468.30199200000004,
+    "ts": "2026-12-11T18:04:18.969Z"
+  },
+  {
+    "symbol": "TSLA",
+    "barTime": 1796999400,
+    "price": 347.63,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 395.977,
+    "zoneHigh": 413.236,
+    "ts": "2026-12-11T18:03:54.962Z"
+  },
+  {
+    "symbol": "META",
+    "barTime": 1796999400,
+    "price": 684.03,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 583.895992,
+    "zoneHigh": 609.111994,
+    "ts": "2026-12-11T18:03:31.000Z"
+  },
+  {
+    "symbol": "GOOGL",
+    "barTime": 1796999400,
+    "price": 268.46,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 285.861994,
+    "zoneHigh": 293.770992,
+    "ts": "2026-12-11T18:03:06.949Z"
+  },
+  {
+    "symbol": "AMZN",
+    "barTime": 1796999400,
+    "price": 255.12,
+    "fired": false,
+    "reason": "PATTERNS_0_OF_2",
+    "biasByTF": {
+      "M15": "BEARISH",
+      "M30": "BEARISH",
+      "H1": "BEARISH",
+      "H2": "BULLISH",
+      "H3": "BEARISH",
+      "H4": "NEUTRAL"
+    },
+    "bias30m": "BEARISH",
+    "bias2h": "BULLISH",
+    "bias15m": "BEARISH",
+    "voteTally": "4/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H1",
+      "H3"
+    ],
+    "htfAligned": true,
+    "confluenceScore": 1,
+    "confluenceLevel": "78.6%",
+    "confluencePivot": "VAH",
+    "patterns": [],
+    "absorptionVeto": false,
+    "ts": "2026-12-11T18:02:42.824Z"
+  },
+  {
+    "symbol": "NVDA",
+    "barTime": 1796999400,
+    "price": 127.04,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 152.452,
+    "zoneHigh": 161.976,
+    "ts": "2026-12-11T18:02:18.881Z"
+  },
+  {
+    "symbol": "MSFT",
+    "barTime": 1796999400,
+    "price": 442.9,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 479.7,
+    "zoneHigh": 494.35,
+    "ts": "2026-12-11T18:01:54.929Z"
+  },
+  {
+    "symbol": "AAPL",
+    "barTime": 1796999400,
+    "price": 340.67,
+    "fired": false,
+    "reason": "NOT_NEAR_ZONE",
+    "zoneLow": 350.992,
+    "zoneHigh": 355.246,
+    "ts": "2026-12-11T18:01:30.817Z"
+  },
+  {
+    "symbol": "DIA",
     "barTime": 1796934600,
     "price": 491.67999,
     "fired": false,
@@ -24548,179 +24767,5 @@
     "zoneLow": 182.525004,
     "zoneHigh": 185.500002,
     "ts": "2026-11-03T22:42:07.547Z"
-  },
-  {
-    "symbol": "MA",
-    "barTime": 1793737800,
-    "price": 647.31,
-    "fired": false,
-    "reason": "NOT_NEAR_ZONE",
-    "zoneLow": 616.928,
-    "zoneHigh": 628.021,
-    "ts": "2026-11-03T22:41:43.500Z"
-  },
-  {
-    "symbol": "V",
-    "barTime": 1793737800,
-    "price": 420.38,
-    "fired": false,
-    "reason": "NOT_NEAR_ZONE",
-    "zoneLow": 401.14,
-    "zoneHigh": 407.54,
-    "ts": "2026-11-03T22:41:19.528Z"
-  },
-  {
-    "symbol": "JPM",
-    "barTime": 1793737800,
-    "price": 338,
-    "fired": false,
-    "reason": "POC_NO2H_GATED",
-    "ts": "2026-11-03T22:40:55.510Z"
-  },
-  {
-    "symbol": "QQQ",
-    "barTime": 1793737800,
-    "price": 685.34003,
-    "fired": false,
-    "reason": "NOT_NEAR_ZONE",
-    "zoneLow": 709.790002,
-    "zoneHigh": 719.609996,
-    "ts": "2026-11-03T22:40:31.528Z"
-  },
-  {
-    "symbol": "SPY",
-    "barTime": 1793737800,
-    "price": 754.40997,
-    "fired": false,
-    "reason": "NOT_NEAR_ZONE",
-    "zoneLow": 764.8009999999999,
-    "zoneHigh": 769.608,
-    "ts": "2026-11-03T22:40:07.464Z"
-  },
-  {
-    "symbol": "SPCX",
-    "barTime": 1793737800,
-    "price": 141.31,
-    "fired": false,
-    "reason": "NOT_NEAR_ZONE",
-    "zoneLow": 153.592,
-    "zoneHigh": 159.876,
-    "ts": "2026-11-03T22:39:43.450Z"
-  },
-  {
-    "symbol": "AVGO",
-    "barTime": 1793737800,
-    "price": 332.089996,
-    "fired": false,
-    "reason": "POC_CONFLUENCE_TOO_LOOSE",
-    "ts": "2026-11-03T22:39:19.453Z"
-  },
-  {
-    "symbol": "NFLX",
-    "biasD1": "BEARISH",
-    "bias30m": "NEUTRAL",
-    "bias2h": "NEUTRAL",
-    "bias15m": "NEUTRAL",
-    "fired": false,
-    "reason": "NO_3OF4_AGREEMENT",
-    "ts": "2026-11-03T22:38:55.488Z"
-  },
-  {
-    "symbol": "AMD",
-    "barTime": 1793737800,
-    "price": 484.47,
-    "fired": false,
-    "reason": "NOT_NEAR_ZONE",
-    "zoneLow": 533.8676744,
-    "zoneHigh": 556.4663372,
-    "ts": "2026-11-03T22:38:31.479Z"
-  },
-  {
-    "symbol": "TSLA",
-    "biasD1": "NEUTRAL",
-    "bias30m": "NEUTRAL",
-    "bias2h": "BULLISH",
-    "bias15m": "BULLISH",
-    "fired": false,
-    "reason": "NO_3OF4_AGREEMENT",
-    "ts": "2026-11-03T22:38:07.445Z"
-  },
-  {
-    "symbol": "META",
-    "barTime": 1793737800,
-    "price": 620.95001,
-    "fired": false,
-    "reason": "NOT_NEAR_ZONE",
-    "zoneLow": 688.8589880000001,
-    "zoneHigh": 716.3419940000001,
-    "ts": "2026-11-03T22:37:43.437Z"
-  },
-  {
-    "symbol": "GOOGL",
-    "barTime": 1793737800,
-    "price": 279.91,
-    "fired": false,
-    "reason": "NOT_NEAR_ZONE",
-    "zoneLow": 321.27,
-    "zoneHigh": 336.05,
-    "ts": "2026-11-03T22:37:19.426Z"
-  },
-  {
-    "symbol": "AMZN",
-    "barTime": 1793737800,
-    "price": 250.74001,
-    "fired": false,
-    "reason": "NOT_NEAR_ZONE",
-    "zoneLow": 236.552,
-    "zoneHigh": 243.73399999999998,
-    "ts": "2026-11-03T22:36:55.418Z"
-  },
-  {
-    "symbol": "NVDA",
-    "barTime": 1793737800,
-    "price": 206.57001,
-    "fired": false,
-    "reason": "NOT_NEAR_ZONE",
-    "zoneLow": 213.664,
-    "zoneHigh": 217.912,
-    "ts": "2026-11-03T22:36:31.414Z"
-  },
-  {
-    "symbol": "MSFT",
-    "barTime": 1793737800,
-    "price": 520.77002,
-    "fired": false,
-    "reason": "FIB_618_EXCLUDED",
-    "ts": "2026-11-03T22:36:07.435Z"
-  },
-  {
-    "symbol": "AAPL",
-    "biasD1": "NEUTRAL",
-    "bias30m": "BEARISH",
-    "bias2h": "NEUTRAL",
-    "bias15m": "BEARISH",
-    "fired": false,
-    "reason": "NO_3OF4_AGREEMENT",
-    "ts": "2026-11-03T22:35:43.423Z"
-  },
-  {
-    "symbol": "DIA",
-    "barTime": 1793723400,
-    "price": 517.24,
-    "fired": false,
-    "reason": "NOT_NEAR_ZONE",
-    "zoneLow": 522.75,
-    "zoneHigh": 525.4300000000001,
-    "ts": "2026-11-03T17:55:42.646Z"
-  },
-  {
-    "symbol": "XOM",
-    "barTime": 1793723400,
-    "price": 178.115,
-    "fired": false,
-    "reason": "NOT_NEAR_ZONE",
-    "zoneLow": 182.525004,
-    "zoneHigh": 185.500002,
-    "ts": "2026-11-03T17:55:10.642Z"
   }
 ]
