@@ -137,6 +137,143 @@
     "hoursHeld": 29
   },
   {
+    "symbol": "AAPL",
+    "direction": "BUY",
+    "entryTime": 1796742900,
+    "entryPrice": 344.61316,
+    "slPrice": 344.61316,
+    "tp1Price": 350.35249035608274,
+    "tp2Price": 352.84249,
+    "origSlPrice": 339.8303847032644,
+    "rr1": 1.2,
+    "rr2": 1.72,
+    "patterns": [
+      "PIN_BAR",
+      "CLOSE_REJECTION"
+    ],
+    "pivot": "VAL",
+    "fibPct": "78.6%",
+    "voteTally": "4/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H1",
+      "H4"
+    ],
+    "voteTotal": 6,
+    "structLabel": "H2",
+    "confluenceScore": 2,
+    "td9Confirms": false,
+    "slAtrMult": 0.25,
+    "prominence": {
+      "prominenceRatio": 31.26920696997512,
+      "computed": true
+    },
+    "migration": {
+      "migrating": false,
+      "direction": null,
+      "distance": 0,
+      "currentPOC": null,
+      "pastPOC": null
+    },
+    "nakedPOC": {
+      "naked": false,
+      "priorPOC": 344.86120735,
+      "tested": true,
+      "aligned": false
+    },
+    "multiTFPOC": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "multiTFFib": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "beMoved": true,
+    "tp1Hit": true,
+    "halfR": 1.2,
+    "result": "TP1+TP2",
+    "exitPrice": 352.84249,
+    "rr": 1.46,
+    "exitTime": 1796757300,
+    "hoursHeld": 4
+  },
+  {
+    "symbol": "AAPL",
+    "direction": "BUY",
+    "entryTime": 1796913000,
+    "entryPrice": 344.61316,
+    "slPrice": 344.61316,
+    "tp1Price": 350.3683548469907,
+    "tp2Price": 360.65249,
+    "origSlPrice": 339.8171642941744,
+    "rr1": 1.2,
+    "rr2": 3.34,
+    "patterns": [
+      "CLOSE_REJECTION"
+    ],
+    "pivot": "VAL",
+    "fibPct": "78.6%",
+    "voteTally": "4/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H2",
+      "H4"
+    ],
+    "voteTotal": 6,
+    "structLabel": "H2",
+    "confluenceScore": 1,
+    "td9Confirms": false,
+    "slAtrMult": 0.25,
+    "prominence": {
+      "prominenceRatio": 1.7842750479971001,
+      "computed": true
+    },
+    "migration": {
+      "migrating": false,
+      "direction": null,
+      "distance": 0,
+      "currentPOC": null,
+      "pastPOC": null
+    },
+    "nakedPOC": {
+      "naked": false,
+      "priorPOC": 344.86120735,
+      "tested": true,
+      "aligned": false
+    },
+    "multiTFPOC": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "multiTFFib": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "beMoved": true,
+    "tp1Hit": true,
+    "halfR": 1.2,
+    "result": "TP1+BE",
+    "exitPrice": 344.61316,
+    "rr": 0.6,
+    "exitTime": 1796921100,
+    "hoursHeld": 2
+  },
+  {
     "symbol": "MSFT",
     "direction": "SELL",
     "entryTime": 1792422900,
@@ -276,145 +413,6 @@
     "hoursHeld": 6
   },
   {
-    "symbol": "GOOGL",
-    "direction": "BUY",
-    "entryTime": 1791481500,
-    "entryPrice": 341.64387094,
-    "slPrice": 341.64387094,
-    "tp1Price": 350.0323311936742,
-    "tp2Price": 363.98789239999996,
-    "origSlPrice": 334.6534873952715,
-    "rr1": 1.2,
-    "rr2": 3.2,
-    "patterns": [
-      "PIN_BAR",
-      "ENGULFING",
-      "LIQUIDITY_SWEEP"
-    ],
-    "pivot": "VAL",
-    "fibPct": "78.6%",
-    "voteTally": "4/6",
-    "agreeing": [
-      "M15",
-      "M30",
-      "H1",
-      "H4"
-    ],
-    "voteTotal": 6,
-    "structLabel": "H2",
-    "confluenceScore": 2,
-    "td9Confirms": false,
-    "slAtrMult": 0.25,
-    "prominence": {
-      "prominenceRatio": 2.425566413904251,
-      "computed": true
-    },
-    "migration": {
-      "migrating": false,
-      "direction": null,
-      "distance": 0,
-      "currentPOC": null,
-      "pastPOC": null
-    },
-    "nakedPOC": {
-      "naked": false,
-      "priorPOC": null,
-      "tested": null,
-      "aligned": false
-    },
-    "multiTFPOC": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "multiTFFib": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "beMoved": true,
-    "tp1Hit": true,
-    "halfR": 1.2,
-    "result": "TP1+BE",
-    "exitPrice": 341.64387094,
-    "rr": 0.6,
-    "exitTime": 1792071000,
-    "hoursHeld": 164
-  },
-  {
-    "symbol": "META",
-    "direction": "BUY",
-    "entryTime": 1791900900,
-    "entryPrice": 726.26432972,
-    "slPrice": 726.26432972,
-    "tp1Price": 746.5391719437044,
-    "tp2Price": 778.7016139,
-    "origSlPrice": 709.3686278669129,
-    "rr1": 1.2,
-    "rr2": 3.1,
-    "patterns": [
-      "POC_RECLAIM",
-      "ENGULFING",
-      "CLOSE_REJECTION",
-      "LIQUIDITY_SWEEP"
-    ],
-    "pivot": "VWAP",
-    "fibPct": "78.6%",
-    "voteTally": "4/6",
-    "agreeing": [
-      "M15",
-      "M30",
-      "H1",
-      "H4"
-    ],
-    "voteTotal": 6,
-    "structLabel": "H2",
-    "confluenceScore": 1,
-    "td9Confirms": false,
-    "slAtrMult": 0.25,
-    "prominence": {
-      "prominenceRatio": 2.665675888045011,
-      "computed": true
-    },
-    "migration": {
-      "migrating": false,
-      "direction": null,
-      "distance": 0,
-      "currentPOC": null,
-      "pastPOC": null
-    },
-    "nakedPOC": {
-      "naked": false,
-      "priorPOC": null,
-      "tested": null,
-      "aligned": false
-    },
-    "multiTFPOC": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3"
-      ]
-    },
-    "multiTFFib": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3"
-      ]
-    },
-    "beMoved": true,
-    "tp1Hit": true,
-    "halfR": 1.2,
-    "result": "TP1+BE",
-    "exitPrice": 726.26432972,
-    "rr": 0.6,
-    "exitTime": 1792071000,
-    "hoursHeld": 47
-  },
-  {
     "symbol": "NFLX",
     "direction": "SELL",
     "entryTime": 1792174500,
@@ -524,8 +522,8 @@
     },
     "nakedPOC": {
       "naked": false,
-      "priorPOC": 764.03764268,
-      "tested": true,
+      "priorPOC": null,
+      "tested": null,
       "aligned": false
     },
     "multiTFPOC": {
@@ -731,8 +729,8 @@
     },
     "nakedPOC": {
       "naked": false,
-      "priorPOC": 356.6168,
-      "tested": true,
+      "priorPOC": null,
+      "tested": null,
       "aligned": false
     },
     "multiTFPOC": {
