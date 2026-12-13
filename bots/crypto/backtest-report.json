@@ -2202,9 +2202,9 @@
       "pastPOC": 14.88385
     },
     "nakedPOC": {
-      "naked": true,
-      "priorPOC": 19.466450000000002,
-      "tested": false,
+      "naked": false,
+      "priorPOC": null,
+      "tested": null,
       "aligned": false
     },
     "multiTFPOC": {
@@ -3110,73 +3110,6 @@
     "rr": 0,
     "exitTime": 1785078900,
     "hoursHeld": 28
-  },
-  {
-    "symbol": "BNB-USDT",
-    "direction": "SELL",
-    "entryTime": 1765478700,
-    "entryPrice": 901.302142,
-    "slPrice": 901.302142,
-    "tp1Price": 865.1955,
-    "tp2Price": 836.343065,
-    "origSlPrice": 930.6981578222699,
-    "rr1": 1.23,
-    "rr2": 2.21,
-    "patterns": [
-      "PIN_BAR",
-      "CLOSE_REJECTION"
-    ],
-    "pivot": "VWAP",
-    "fibPct": "78.6%",
-    "voteTally": "4/6",
-    "agreeing": [
-      "M15",
-      "M30",
-      "H1",
-      "H4"
-    ],
-    "voteTotal": 6,
-    "structLabel": "H2",
-    "confluenceScore": 1,
-    "td9Confirms": false,
-    "slAtrMult": 0.25,
-    "prominence": {
-      "prominenceRatio": 1.5744325527981797,
-      "computed": true
-    },
-    "migration": {
-      "migrating": true,
-      "direction": "DOWN",
-      "distance": -98.42662000000007,
-      "currentPOC": 892.916525,
-      "pastPOC": 991.343145
-    },
-    "nakedPOC": {
-      "naked": false,
-      "priorPOC": null,
-      "tested": null,
-      "aligned": false
-    },
-    "multiTFPOC": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "multiTFFib": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "beMoved": true,
-    "result": "BE",
-    "exitPrice": 901.302142,
-    "rr": 0,
-    "exitTime": 1765641600,
-    "hoursHeld": 45
   },
   {
     "symbol": "BNB-USDT",
@@ -5048,8 +4981,8 @@
     },
     "nakedPOC": {
       "naked": false,
-      "priorPOC": 2.97374,
-      "tested": true,
+      "priorPOC": null,
+      "tested": null,
       "aligned": false
     },
     "multiTFPOC": {
