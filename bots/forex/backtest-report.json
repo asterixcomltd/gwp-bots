@@ -513,11 +513,11 @@
       "computed": true
     },
     "migration": {
-      "migrating": true,
-      "direction": "UP",
-      "distance": 0.01404099999999997,
-      "currentPOC": 1.1755608499999999,
-      "pastPOC": 1.16151985
+      "migrating": false,
+      "direction": null,
+      "distance": 0,
+      "currentPOC": null,
+      "pastPOC": null
     },
     "nakedPOC": {
       "naked": false,
@@ -1539,9 +1539,9 @@
       "pastPOC": 1.31499275
     },
     "nakedPOC": {
-      "naked": true,
-      "priorPOC": 1.31531,
-      "tested": false,
+      "naked": false,
+      "priorPOC": null,
+      "tested": null,
       "aligned": false
     },
     "multiTFPOC": {
@@ -2172,6 +2172,78 @@
     "rr": -0.2,
     "exitTime": 1796020200,
     "hoursHeld": 70
+  },
+  {
+    "symbol": "GBP/USD",
+    "direction": "BUY",
+    "entryTime": 1796845500,
+    "entryPrice": 1.2967513800000001,
+    "slPrice": 1.2967513800000001,
+    "tp1Price": 1.303235,
+    "tp2Price": 1.33593915,
+    "origSlPrice": 1.2914014015757882,
+    "rr1": 1.21,
+    "rr2": 7.32,
+    "patterns": [
+      "POC_RECLAIM",
+      "ENGULFING",
+      "CLOSE_REJECTION"
+    ],
+    "pivot": "VAL",
+    "fibPct": "78.6%",
+    "voteTally": "6/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H1",
+      "H2",
+      "H3",
+      "H4"
+    ],
+    "voteTotal": 6,
+    "structLabel": "H2",
+    "confluenceScore": 2,
+    "td9Confirms": false,
+    "slAtrMult": 0.25,
+    "prominence": {
+      "prominenceRatio": 2.130181818181847,
+      "computed": true
+    },
+    "migration": {
+      "migrating": true,
+      "direction": "DOWN",
+      "distance": -0.024174499999999988,
+      "currentPOC": 1.29919125,
+      "pastPOC": 1.32336575
+    },
+    "nakedPOC": {
+      "naked": false,
+      "priorPOC": 1.3235352,
+      "tested": true,
+      "aligned": false
+    },
+    "multiTFPOC": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "multiTFFib": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "beMoved": true,
+    "tp1Hit": true,
+    "halfR": 1.21,
+    "result": "TP1+BE",
+    "exitPrice": 1.2967513800000001,
+    "rr": 0.6,
+    "exitTime": 1796913000,
+    "hoursHeld": 19
   },
   {
     "symbol": "USD/JPY",
@@ -3596,17 +3668,17 @@
   {
     "symbol": "NZD/USD",
     "direction": "SELL",
-    "entryTime": 1766043900,
-    "entryPrice": 0.5783371399999999,
-    "slPrice": 0.5783371399999999,
-    "tp1Price": 0.571905,
+    "entryTime": 1766090700,
+    "entryPrice": 0.5795655,
+    "slPrice": 0.5795655,
+    "tp1Price": 0.574775,
     "tp2Price": 0.56613878535,
-    "origSlPrice": 0.5834393179906423,
-    "rr1": 1.26,
-    "rr2": 2.39,
+    "origSlPrice": 0.5834565582472272,
+    "rr1": 1.23,
+    "rr2": 3.45,
     "patterns": [
-      "PIN_BAR",
-      "LIQUIDITY_SWEEP"
+      "POC_RECLAIM",
+      "ENGULFING"
     ],
     "pivot": "VWAP",
     "fibPct": "78.6%",
@@ -3623,7 +3695,7 @@
     "td9Confirms": false,
     "slAtrMult": 0.25,
     "prominence": {
-      "prominenceRatio": 2.2175122106899496,
+      "prominenceRatio": 2.2864067745105277,
       "computed": true
     },
     "migration": {
@@ -3653,11 +3725,13 @@
       ]
     },
     "beMoved": true,
-    "result": "EARLY_TIMEOUT",
-    "exitPrice": 0.57508,
-    "rr": 0.64,
-    "exitTime": 1766354400,
-    "hoursHeld": 86
+    "tp1Hit": true,
+    "halfR": 1.23,
+    "result": "TP1+BE",
+    "exitPrice": 0.5795655,
+    "rr": 0.61,
+    "exitTime": 1766413800,
+    "hoursHeld": 90
   },
   {
     "symbol": "NZD/USD",
@@ -4100,9 +4174,9 @@
     "migration": {
       "migrating": false,
       "direction": null,
-      "distance": -0.0001716565499999545,
-      "currentPOC": 0.79527210345,
-      "pastPOC": 0.7954437599999999
+      "distance": 0,
+      "currentPOC": null,
+      "pastPOC": null
     },
     "nakedPOC": {
       "naked": false,
@@ -5617,8 +5691,8 @@
     },
     "nakedPOC": {
       "naked": false,
-      "priorPOC": 0.87864999875,
-      "tested": true,
+      "priorPOC": null,
+      "tested": null,
       "aligned": false
     },
     "multiTFPOC": {
@@ -7075,8 +7149,8 @@
     },
     "nakedPOC": {
       "naked": false,
-      "priorPOC": 1.7828223,
-      "tested": true,
+      "priorPOC": null,
+      "tested": null,
       "aligned": false
     },
     "multiTFPOC": {
@@ -7905,9 +7979,9 @@
     "migration": {
       "migrating": false,
       "direction": null,
-      "distance": 0.0003931000000001461,
-      "currentPOC": 1.8464703500000001,
-      "pastPOC": 1.84607725
+      "distance": 0,
+      "currentPOC": null,
+      "pastPOC": null
     },
     "nakedPOC": {
       "naked": false,
