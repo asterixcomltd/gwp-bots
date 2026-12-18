@@ -1,5 +1,5 @@
 {
-  "_lastRunAt": "2026-12-18T08:36:59.290Z",
+  "_lastRunAt": "2026-12-18T15:24:22.772Z",
   "MSFT": {
     "signal": "WAITING_FOR_ZONE",
     "direction": "SELL",
@@ -24,7 +24,7 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-18T08:30:35.151Z"
+    "updatedAt": "2026-12-18T15:17:58.635Z"
   },
   "GOOGL": {
     "signal": "NO_AGREEMENT",
@@ -41,7 +41,7 @@
     "bias30m": "BULLISH",
     "bias2h": "NEUTRAL",
     "bias15m": "BULLISH",
-    "updatedAt": "2026-12-18T08:31:47.189Z"
+    "updatedAt": "2026-12-18T15:19:10.657Z"
   },
   "META": {
     "signal": "WAITING_FOR_ZONE",
@@ -67,7 +67,7 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-18T08:32:11.180Z"
+    "updatedAt": "2026-12-18T15:19:34.673Z"
   },
   "TSLA": {
     "signal": "NO_AGREEMENT",
@@ -84,7 +84,7 @@
     "bias30m": "BULLISH",
     "bias2h": "NEUTRAL",
     "bias15m": "BULLISH",
-    "updatedAt": "2026-12-18T08:32:35.204Z"
+    "updatedAt": "2026-12-18T15:19:58.689Z"
   },
   "AMD": {
     "signal": "WAITING_FOR_ZONE",
@@ -110,7 +110,7 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-18T08:32:59.193Z"
+    "updatedAt": "2026-12-18T15:20:22.705Z"
   },
   "NFLX": {
     "signal": "SCANNED",
@@ -141,7 +141,7 @@
     "swingHigh": 62.71,
     "swingLow": 57.935,
     "atrStruct": 0.8366063232519386,
-    "updatedAt": "2026-12-18T08:33:23.209Z"
+    "updatedAt": "2026-12-18T15:20:46.701Z"
   },
   "NVDA": {
     "signal": "NO_AGREEMENT",
@@ -158,24 +158,38 @@
     "bias30m": "BULLISH",
     "bias2h": "BEARISH",
     "bias15m": "BULLISH",
-    "updatedAt": "2026-12-18T08:30:59.144Z"
+    "updatedAt": "2026-12-18T15:18:22.646Z"
   },
   "AMZN": {
-    "signal": "NO_AGREEMENT",
-    "direction": null,
+    "signal": "SCANNED",
     "price": 259.60001,
+    "direction": "BUY",
+    "voteTally": "5/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H1",
+      "H3",
+      "H4"
+    ],
     "biasByTF": {
-      "M15": "NEUTRAL",
-      "M30": "NEUTRAL",
+      "M15": "BULLISH",
+      "M30": "BULLISH",
       "H1": "BULLISH",
       "H2": "NEUTRAL",
       "H3": "BULLISH",
       "H4": "BULLISH"
     },
-    "bias30m": "NEUTRAL",
+    "bias30m": "BULLISH",
     "bias2h": "NEUTRAL",
-    "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-18T08:31:23.178Z"
+    "bias15m": "BULLISH",
+    "poc": 262.1311,
+    "vah": 275.1133,
+    "val": 254.6565,
+    "swingHigh": 267,
+    "swingLow": 245.57,
+    "atrStruct": 3.176955966599929,
+    "updatedAt": "2026-12-18T15:18:46.652Z"
   },
   "AVGO": {
     "signal": "WAITING_FOR_ZONE",
@@ -183,25 +197,24 @@
     "price": 389.049988,
     "biasByTF": {
       "M15": "BULLISH",
-      "M30": "BULLISH",
+      "M30": "NEUTRAL",
       "H1": "BULLISH",
       "H2": "BULLISH",
       "H3": "BULLISH",
       "H4": "BULLISH"
     },
-    "bias30m": "BULLISH",
+    "bias30m": "NEUTRAL",
     "bias2h": "BULLISH",
     "bias15m": "BULLISH",
-    "voteTally": "6/6",
+    "voteTally": "5/6",
     "agreeing": [
       "M15",
-      "M30",
       "H1",
       "H2",
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-18T08:33:47.207Z"
+    "updatedAt": "2026-12-18T15:21:10.700Z"
   },
   "AAPL": {
     "signal": "WAITING_FOR_ZONE",
@@ -227,7 +240,7 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-18T08:30:11.149Z"
+    "updatedAt": "2026-12-18T15:17:34.636Z"
   },
   "SPCX": {
     "signal": "WAITING_FOR_ZONE",
@@ -253,7 +266,7 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-18T08:34:11.221Z"
+    "updatedAt": "2026-12-18T15:21:34.720Z"
   },
   "SPY": {
     "signal": "SCANNED",
@@ -283,7 +296,7 @@
     "swingHigh": 741.32001,
     "swingLow": 687.78,
     "atrStruct": 5.474605842189356,
-    "updatedAt": "2026-12-18T08:34:35.227Z"
+    "updatedAt": "2026-12-18T15:21:58.723Z"
   },
   "QQQ": {
     "signal": "WAITING_FOR_ZONE",
@@ -308,41 +321,41 @@
       "H2",
       "H3"
     ],
-    "updatedAt": "2026-12-18T08:34:59.307Z"
+    "updatedAt": "2026-12-18T15:22:22.807Z"
   },
   "JPM": {
     "signal": "NO_AGREEMENT",
     "direction": null,
     "price": 300.94,
     "biasByTF": {
-      "M15": "NEUTRAL",
-      "M30": "NEUTRAL",
+      "M15": "BULLISH",
+      "M30": "BULLISH",
       "H1": "NEUTRAL",
       "H2": "NEUTRAL",
       "H3": "NEUTRAL",
       "H4": "BEARISH"
     },
-    "bias30m": "NEUTRAL",
+    "bias30m": "BULLISH",
     "bias2h": "NEUTRAL",
-    "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-18T08:35:23.279Z"
+    "bias15m": "BULLISH",
+    "updatedAt": "2026-12-18T15:22:46.745Z"
   },
   "V": {
     "signal": "NO_AGREEMENT",
     "direction": null,
     "price": 423.92001,
     "biasByTF": {
-      "M15": "NEUTRAL",
-      "M30": "NEUTRAL",
+      "M15": "BULLISH",
+      "M30": "BULLISH",
       "H1": "NEUTRAL",
       "H2": "BEARISH",
       "H3": "NEUTRAL",
       "H4": "BULLISH"
     },
-    "bias30m": "NEUTRAL",
+    "bias30m": "BULLISH",
     "bias2h": "BEARISH",
-    "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-18T08:35:47.258Z"
+    "bias15m": "BULLISH",
+    "updatedAt": "2026-12-18T15:23:10.779Z"
   },
   "MA": {
     "signal": "NO_AGREEMENT",
@@ -350,16 +363,16 @@
     "price": 646.17999,
     "biasByTF": {
       "M15": "NEUTRAL",
-      "M30": "BEARISH",
-      "H1": "NEUTRAL",
+      "M30": "NEUTRAL",
+      "H1": "BEARISH",
       "H2": "BEARISH",
       "H3": "NEUTRAL",
       "H4": "NEUTRAL"
     },
-    "bias30m": "BEARISH",
+    "bias30m": "NEUTRAL",
     "bias2h": "BEARISH",
     "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-18T08:36:11.264Z"
+    "updatedAt": "2026-12-18T15:23:34.747Z"
   },
   "XOM": {
     "signal": "WAITING_FOR_ZONE",
@@ -385,7 +398,7 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-18T08:36:35.283Z"
+    "updatedAt": "2026-12-18T15:23:58.788Z"
   },
   "DIA": {
     "signal": "WAITING_FOR_ZONE",
@@ -411,6 +424,6 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-18T08:36:59.285Z"
+    "updatedAt": "2026-12-18T15:24:22.766Z"
   }
 }
