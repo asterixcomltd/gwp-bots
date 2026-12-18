@@ -1,9 +1,9 @@
 {
-  "_lastRunAt": "2026-12-18T11:56:03.924Z",
+  "_lastRunAt": "2026-12-18T12:11:01.976Z",
   "SOL-USDT": {
     "signal": "WAITING_FOR_ZONE",
     "direction": "SELL",
-    "price": 55.07,
+    "price": 55.4,
     "biasByTF": {
       "M15": "BEARISH",
       "M30": "BEARISH",
@@ -24,12 +24,12 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-18T11:55:24.424Z"
+    "updatedAt": "2026-12-18T12:10:22.861Z"
   },
   "XRP-USDT": {
     "signal": "NO_AGREEMENT",
     "direction": null,
-    "price": 0.75579,
+    "price": 0.76026,
     "biasByTF": {
       "M15": "BULLISH",
       "M30": "NEUTRAL",
@@ -41,11 +41,82 @@
     "bias30m": "NEUTRAL",
     "bias2h": "BEARISH",
     "bias15m": "BULLISH",
-    "updatedAt": "2026-12-18T11:55:28.827Z"
+    "updatedAt": "2026-12-18T12:10:27.164Z"
   },
   "ADA-USDT": {
     "signal": "SCANNED",
-    "price": 0.126,
+    "price": 0.1264,
+    "direction": "BUY",
+    "voteTally": "4/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H1",
+      "H3"
+    ],
+    "biasByTF": {
+      "M15": "BULLISH",
+      "M30": "BULLISH",
+      "H1": "BULLISH",
+      "H2": "BEARISH",
+      "H3": "BULLISH",
+      "H4": "BEARISH"
+    },
+    "bias30m": "BULLISH",
+    "bias2h": "BEARISH",
+    "bias15m": "BULLISH",
+    "poc": 0.129884,
+    "vah": 0.151388,
+    "val": 0.11759599999999999,
+    "swingHigh": 0.1513,
+    "swingLow": 0.1103,
+    "atrStruct": 0.0020448204792537427,
+    "updatedAt": "2026-12-18T12:10:29.321Z"
+  },
+  "DOGE-USDT": {
+    "signal": "NO_AGREEMENT",
+    "direction": null,
+    "price": 0.04585,
+    "biasByTF": {
+      "M15": "BULLISH",
+      "M30": "BULLISH",
+      "H1": "NEUTRAL",
+      "H2": "BEARISH",
+      "H3": "BEARISH",
+      "H4": "BEARISH"
+    },
+    "bias30m": "BULLISH",
+    "bias2h": "BEARISH",
+    "bias15m": "BULLISH",
+    "updatedAt": "2026-12-18T12:10:31.470Z"
+  },
+  "BNB-USDT": {
+    "signal": "WAITING_FOR_ZONE",
+    "direction": "SELL",
+    "price": 433.698,
+    "biasByTF": {
+      "M15": "NEUTRAL",
+      "M30": "NEUTRAL",
+      "H1": "BEARISH",
+      "H2": "BEARISH",
+      "H3": "BEARISH",
+      "H4": "BEARISH"
+    },
+    "bias30m": "NEUTRAL",
+    "bias2h": "BEARISH",
+    "bias15m": "NEUTRAL",
+    "voteTally": "4/6",
+    "agreeing": [
+      "H1",
+      "H2",
+      "H3",
+      "H4"
+    ],
+    "updatedAt": "2026-12-18T12:10:38.137Z"
+  },
+  "DOT-USDT": {
+    "signal": "SCANNED",
+    "price": 0.5638,
     "direction": "BUY",
     "voteTally": "4/6",
     "agreeing": [
@@ -60,88 +131,23 @@
       "H1": "BULLISH",
       "H2": "NEUTRAL",
       "H3": "BULLISH",
-      "H4": "BEARISH"
+      "H4": "NEUTRAL"
     },
     "bias30m": "BULLISH",
     "bias2h": "NEUTRAL",
     "bias15m": "BULLISH",
-    "poc": 0.121639,
-    "vah": 0.151355,
-    "val": 0.11616499999999999,
-    "swingHigh": 0.1521,
-    "swingLow": 0.1103,
-    "atrStruct": 0.00207134513150403,
-    "updatedAt": "2026-12-18T11:55:31.063Z"
-  },
-  "DOGE-USDT": {
-    "signal": "NO_AGREEMENT",
-    "direction": null,
-    "price": 0.04581,
-    "biasByTF": {
-      "M15": "BULLISH",
-      "M30": "BULLISH",
-      "H1": "NEUTRAL",
-      "H2": "BEARISH",
-      "H3": "BEARISH",
-      "H4": "BEARISH"
-    },
-    "bias30m": "BULLISH",
-    "bias2h": "BEARISH",
-    "bias15m": "BULLISH",
-    "updatedAt": "2026-12-18T11:55:33.255Z"
-  },
-  "BNB-USDT": {
-    "signal": "NO_AGREEMENT",
-    "direction": null,
-    "price": 432.057,
-    "biasByTF": {
-      "M15": "NEUTRAL",
-      "M30": "NEUTRAL",
-      "H1": "NEUTRAL",
-      "H2": "BEARISH",
-      "H3": "BEARISH",
-      "H4": "BEARISH"
-    },
-    "bias30m": "NEUTRAL",
-    "bias2h": "BEARISH",
-    "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-18T11:55:39.796Z"
-  },
-  "DOT-USDT": {
-    "signal": "SCANNED",
-    "price": 0.567,
-    "direction": "BUY",
-    "voteTally": "5/6",
-    "agreeing": [
-      "M15",
-      "M30",
-      "H1",
-      "H3",
-      "H4"
-    ],
-    "biasByTF": {
-      "M15": "BULLISH",
-      "M30": "BULLISH",
-      "H1": "BULLISH",
-      "H2": "NEUTRAL",
-      "H3": "BULLISH",
-      "H4": "BULLISH"
-    },
-    "bias30m": "BULLISH",
-    "bias2h": "NEUTRAL",
-    "bias15m": "BULLISH",
-    "poc": 0.542165,
-    "vah": 0.673149,
-    "val": 0.500063,
-    "swingHigh": 0.6841,
+    "poc": 0.541815,
+    "vah": 0.672239,
+    "val": 0.499893,
+    "swingHigh": 0.6789,
     "swingLow": 0.4603,
-    "atrStruct": 0.011421976978721661,
-    "updatedAt": "2026-12-18T11:55:41.806Z"
+    "atrStruct": 0.011320407194527258,
+    "updatedAt": "2026-12-18T12:10:40.287Z"
   },
   "TRX-USDT": {
     "signal": "WAITING_FOR_ZONE",
     "direction": "BUY",
-    "price": 0.2809,
+    "price": 0.2816,
     "biasByTF": {
       "M15": "BULLISH",
       "M30": "BULLISH",
@@ -160,12 +166,12 @@
       "H1",
       "H3"
     ],
-    "updatedAt": "2026-12-18T11:55:46.294Z"
+    "updatedAt": "2026-12-18T12:10:44.725Z"
   },
   "AVAX-USDT": {
     "signal": "WAITING_FOR_ZONE",
     "direction": "BUY",
-    "price": 5.88,
+    "price": 5.873,
     "biasByTF": {
       "M15": "BULLISH",
       "M30": "BULLISH",
@@ -186,11 +192,11 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-18T11:55:35.496Z"
+    "updatedAt": "2026-12-18T12:10:33.744Z"
   },
   "LINK-USDT": {
     "signal": "SCANNED",
-    "price": 7.5494,
+    "price": 7.5713,
     "direction": "BUY",
     "voteTally": "4/6",
     "agreeing": [
@@ -213,34 +219,34 @@
     "poc": 9.168432500000002,
     "vah": 10.9631345,
     "val": 7.5446545,
-    "swingHigh": 9.1831,
+    "swingHigh": 9.1476,
     "swingLow": 6.7114,
-    "atrStruct": 0.12191725207071333,
-    "updatedAt": "2026-12-18T11:55:37.506Z"
+    "atrStruct": 0.12053744835137666,
+    "updatedAt": "2026-12-18T12:10:35.979Z"
   },
   "ETH-USDT": {
     "signal": "NO_AGREEMENT",
     "direction": null,
-    "price": 1428.1,
+    "price": 1440.1,
     "biasByTF": {
       "M15": "BULLISH",
       "M30": "BULLISH",
       "H1": "NEUTRAL",
       "H2": "BEARISH",
-      "H3": "BEARISH",
+      "H3": "BULLISH",
       "H4": "BEARISH"
     },
     "bias30m": "BULLISH",
     "bias2h": "BEARISH",
     "bias15m": "BULLISH",
-    "updatedAt": "2026-12-18T11:55:22.231Z"
+    "updatedAt": "2026-12-18T12:10:20.709Z"
   },
   "BTC-USDT": {
     "signal": "WAITING_FOR_ZONE",
     "direction": "SELL",
-    "price": 44425.9,
+    "price": 44521.4,
     "biasByTF": {
-      "M15": "BEARISH",
+      "M15": "NEUTRAL",
       "M30": "NEUTRAL",
       "H1": "BEARISH",
       "H2": "BEARISH",
@@ -249,75 +255,76 @@
     },
     "bias30m": "NEUTRAL",
     "bias2h": "BEARISH",
-    "bias15m": "BEARISH",
-    "voteTally": "5/6",
+    "bias15m": "NEUTRAL",
+    "voteTally": "4/6",
     "agreeing": [
-      "M15",
       "H1",
       "H2",
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-18T11:55:26.633Z"
+    "updatedAt": "2026-12-18T12:10:25.012Z"
   },
   "POL-USDT": {
     "signal": "WAITING_FOR_ZONE",
     "direction": "SELL",
-    "price": 0.0586,
+    "price": 0.0578,
     "biasByTF": {
       "M15": "BEARISH",
-      "M30": "NEUTRAL",
+      "M30": "BEARISH",
       "H1": "BEARISH",
       "H2": "BEARISH",
       "H3": "BEARISH",
       "H4": "BEARISH"
     },
-    "bias30m": "NEUTRAL",
+    "bias30m": "BEARISH",
     "bias2h": "BEARISH",
     "bias15m": "BEARISH",
-    "voteTally": "5/6",
+    "voteTally": "6/6",
     "agreeing": [
       "M15",
+      "M30",
       "H1",
       "H2",
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-18T11:55:48.509Z"
+    "updatedAt": "2026-12-18T12:10:46.927Z"
   },
   "MNT-USDT": {
     "signal": "WAITING_FOR_ZONE",
     "direction": "SELL",
-    "price": 0.1903,
+    "price": 0.1904,
     "biasByTF": {
       "M15": "BEARISH",
-      "M30": "NEUTRAL",
+      "M30": "BEARISH",
       "H1": "BEARISH",
       "H2": "BEARISH",
       "H3": "BEARISH",
       "H4": "BEARISH"
     },
-    "bias30m": "NEUTRAL",
+    "bias30m": "BEARISH",
     "bias2h": "BEARISH",
     "bias15m": "BEARISH",
-    "voteTally": "5/6",
+    "voteTally": "6/6",
     "agreeing": [
       "M15",
+      "M30",
       "H1",
       "H2",
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-18T11:55:50.717Z"
+    "updatedAt": "2026-12-18T12:10:49.085Z"
   },
   "LTC-USDT": {
-    "signal": "NO_AGREEMENT",
-    "direction": null,
-    "price": 40.46,
+    "signal": "WAITING_FOR_ZONE",
+    "direction": "BUY",
+    "price": 40.71,
     "biasByTF": {
       "M15": "NEUTRAL",
       "M30": "NEUTRAL",
-      "H1": "NEUTRAL",
+      "H1": "BULLISH",
       "H2": "BULLISH",
       "H3": "BULLISH",
       "H4": "BULLISH"
@@ -325,12 +332,19 @@
     "bias30m": "NEUTRAL",
     "bias2h": "BULLISH",
     "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-18T11:55:44.004Z"
+    "voteTally": "4/6",
+    "agreeing": [
+      "H1",
+      "H2",
+      "H3",
+      "H4"
+    ],
+    "updatedAt": "2026-12-18T12:10:42.437Z"
   },
   "ATOM-USDT": {
     "signal": "WAITING_FOR_ZONE",
     "direction": "SELL",
-    "price": 0.9208,
+    "price": 0.925,
     "biasByTF": {
       "M15": "BEARISH",
       "M30": "BEARISH",
@@ -351,38 +365,36 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-18T11:55:52.911Z"
+    "updatedAt": "2026-12-18T12:10:51.235Z"
   },
   "NEAR-USDT": {
     "signal": "WAITING_FOR_ZONE",
     "direction": "SELL",
-    "price": 2.2464,
+    "price": 2.2446,
     "biasByTF": {
-      "M15": "BEARISH",
-      "M30": "BEARISH",
+      "M15": "NEUTRAL",
+      "M30": "NEUTRAL",
       "H1": "BEARISH",
       "H2": "BEARISH",
       "H3": "BEARISH",
       "H4": "BEARISH"
     },
-    "bias30m": "BEARISH",
+    "bias30m": "NEUTRAL",
     "bias2h": "BEARISH",
-    "bias15m": "BEARISH",
-    "voteTally": "6/6",
+    "bias15m": "NEUTRAL",
+    "voteTally": "4/6",
     "agreeing": [
-      "M15",
-      "M30",
       "H1",
       "H2",
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-18T11:55:55.106Z"
+    "updatedAt": "2026-12-18T12:10:53.383Z"
   },
   "APT-USDT": {
     "signal": "NO_AGREEMENT",
     "direction": null,
-    "price": 0.3404,
+    "price": 0.3423,
     "biasByTF": {
       "M15": "BULLISH",
       "M30": "BULLISH",
@@ -394,31 +406,38 @@
     "bias30m": "BULLISH",
     "bias2h": "NEUTRAL",
     "bias15m": "BULLISH",
-    "updatedAt": "2026-12-18T11:55:57.299Z"
+    "updatedAt": "2026-12-18T12:10:55.535Z"
   },
   "ARB-USDT": {
-    "signal": "NO_AGREEMENT",
-    "direction": null,
-    "price": 0.1042,
+    "signal": "WAITING_FOR_ZONE",
+    "direction": "SELL",
+    "price": 0.1033,
     "biasByTF": {
       "M15": "NEUTRAL",
-      "M30": "NEUTRAL",
+      "M30": "BEARISH",
       "H1": "NEUTRAL",
       "H2": "BEARISH",
-      "H3": "NEUTRAL",
-      "H4": "NEUTRAL"
+      "H3": "BEARISH",
+      "H4": "BEARISH"
     },
-    "bias30m": "NEUTRAL",
+    "bias30m": "BEARISH",
     "bias2h": "BEARISH",
     "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-18T11:55:59.514Z"
+    "voteTally": "4/6",
+    "agreeing": [
+      "M30",
+      "H2",
+      "H3",
+      "H4"
+    ],
+    "updatedAt": "2026-12-18T12:10:57.675Z"
   },
   "OP-USDT": {
     "signal": "NO_AGREEMENT",
     "direction": null,
-    "price": 0.0636,
+    "price": 0.0634,
     "biasByTF": {
-      "M15": "NEUTRAL",
+      "M15": "BULLISH",
       "M30": "BULLISH",
       "H1": "BULLISH",
       "H2": "BEARISH",
@@ -427,13 +446,13 @@
     },
     "bias30m": "BULLISH",
     "bias2h": "BEARISH",
-    "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-18T11:56:01.720Z"
+    "bias15m": "BULLISH",
+    "updatedAt": "2026-12-18T12:10:59.822Z"
   },
   "SUI-USDT": {
     "signal": "NO_AGREEMENT",
     "direction": null,
-    "price": 0.5584,
+    "price": 0.5605,
     "biasByTF": {
       "M15": "NEUTRAL",
       "M30": "NEUTRAL",
@@ -445,6 +464,6 @@
     "bias30m": "NEUTRAL",
     "bias2h": "BEARISH",
     "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-18T11:56:03.920Z"
+    "updatedAt": "2026-12-18T12:11:01.971Z"
   }
 }
