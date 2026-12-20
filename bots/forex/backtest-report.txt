@@ -9,29 +9,29 @@
     here was chosen to hit a target win rate — see config.js header.
 
 ── SUMMARY ─────────────────────────────────────────────────────────
-  Total signals fired    : 123  (~2.39/week across all symbols)
-  Closed trades          : 123
+  Total signals fired    : 121  (~2.35/week across all symbols)
+  Closed trades          : 121
   Open (unrealised)      : 0
-  Win rate (all closed)  : 80.5%  (99W / 24L)
-  No-real-loss rate      : 98.4%  (121 no-loss / 2 real loss — excludes 22 breakeven scratches; this is NOT the same as "win rate")
-  Profit factor          : 167.91
-  Total R accumulated    : 128.52R
+  Win rate (all closed)  : 80.2%  (97W / 24L)
+  No-real-loss rate      : 98.3%  (119 no-loss / 2 real loss — excludes 22 breakeven scratches; this is NOT the same as "win rate")
+  Profit factor          : 165.31
+  Total R accumulated    : 126.52R
   Avg win / avg loss     : +1.31R / -0.03R
   Avg hours held         : 52h
 
 ── OUTCOME BREAKDOWN ───────────────────────────────────────────────
-  TP1 reached (partial banked) : 83
-  TP2 reached (full target)    : 52
-    ..of which runner gave back to BE : 31
+  TP1 reached (partial banked) : 81
+  TP2 reached (full target)    : 51
+    ..of which runner gave back to BE : 30
   SL hits                      : 0
   BE hits (never reached TP1)  : 22
   Timeouts                     : 18
 
 ── $ P&L SIMULATION (1.5% risk/trade + 0.1% slippage, $1000 start) ──
-  Final capital : $4638.79  (363.9% return)  |  Max drawdown: 1.0%
+  Final capital : $4526.11  (352.6% return)  |  Max drawdown: 1.0%
 
 ── TIMEFRAME VOTE BREAKDOWN ────────────────────────────────────────
-  4/6 agreement: 100 signals
+  4/6 agreement: 98 signals
   5/6 agreement: 15 signals
   6/6 agreement: 8 signals
 
@@ -43,33 +43,33 @@
   GBP/JPY    5 trades | 80% WR | 6.65R total
   AUD/USD    6 trades | 50% WR | 2.66R total
   USD/CAD    6 trades | 83% WR | 6.27R total
-  NZD/USD    7 trades | 57% WR | 3.86R total
+  NZD/USD    6 trades | 50% WR | 3.25R total
   USD/CHF    10 trades | 70% WR | 9.51R total
   EUR/JPY    11 trades | 100% WR | 15.30R total
   EUR/GBP    17 trades | 88% WR | 22.96R total
   AUD/JPY    4 trades | 100% WR | 3.65R total
-  EUR/AUD    13 trades | 85% WR | 16.19R total
+  EUR/AUD    12 trades | 83% WR | 14.80R total
   GBP/CAD    7 trades | 100% WR | 7.33R total
 
 ── BY DIRECTION ────────────────────────────────────────────────────
   BUY    62 trades | 77% WR | 63.91R total
-  SELL   61 trades | 84% WR | 64.61R total
+  SELL   59 trades | 83% WR | 62.61R total
 
 ── BY CONFIDENCE TIER (drives RISK_TIER_MATRIX) ─────────────────────
-  no-2H-confirm   86 trades | 73.3% WR | 0 SL | 81.94R total
+  no-2H-confirm   84 trades | 72.6% WR | 0 SL | 79.94R total
   2H-confirmed    37 trades | 97.3% WR | 0 SL | 46.58R total
 
 ── BY PIVOT (drives RISK_TIER_MATRIX) ───────────────────────────────
-  VWAP            60 trades | 75.0% WR | 0 SL | 54.13R total
+  VWAP            58 trades | 74.1% WR | 0 SL | 52.13R total
   POC             5 trades | 100.0% WR | 0 SL | 6.48R total
   VAL             33 trades | 81.8% WR | 0 SL | 37.72R total
   VAH             25 trades | 88.0% WR | 0 SL | 30.19R total
 
 ── BY FIB LEVEL ──────────────────────────────────────────────────────
-  78.6%           123 trades | 80.5% WR | 0 SL | 128.52R total
+  78.6%           121 trades | 80.2% WR | 0 SL | 126.52R total
 
 ── BY VOTE TALLY (drives VOTE_STRENGTH_MULT) ────────────────────────
-  4-of-6          100 trades | 78.0% WR | 0 SL | 103.13R total
+  4-of-6          98 trades | 77.6% WR | 0 SL | 101.13R total
   5-of-6          15 trades | 86.7% WR | 0 SL | 13.62R total
   6-of-6          8 trades | 100.0% WR | 0 SL | 11.77R total
 
@@ -79,76 +79,76 @@
   aligned (H4)         2 trades | 100.0% WR | 0 SL | 1.20R total
 
 ── BY MULTI-TF FIB ALIGNMENT (all pivots — DUAL_MULTI_TF_GATE) ──────
-  aligned (H3+H4)      123 trades | 80.5% WR | 0 SL | 128.52R total
+  aligned (H3+H4)      121 trades | 80.2% WR | 0 SL | 126.52R total
 
 ── FUNNEL DIAGNOSTICS (M15 ticks surviving each gate, per symbol) ───
   XAU/USD:
-    scanned=31094  voteOk=20356(bull=8683/bear=11673)  volatilityOk=20356  structureOk=20356
-    notOverExtended=20356  nearZone=1154  prominenceOk=549  confluenceOk=549  htf2hAligned=518  dualMultiTFOk=290
+    scanned=31190  voteOk=20335(bull=8220/bear=12115)  volatilityOk=20335  structureOk=20335
+    notOverExtended=20335  nearZone=1174  prominenceOk=557  confluenceOk=557  htf2hAligned=526  dualMultiTFOk=290
     notInvalidated=290  cooldownOk=290  triggerOk=33  timingOk=0  driftOk=33  tp2RangeOk=7  opened=7
   EUR/USD:
-    scanned=30737  voteOk=20009(bull=6559/bear=13450)  volatilityOk=20009  structureOk=20009
-    notOverExtended=20009  nearZone=2408  prominenceOk=842  confluenceOk=842  htf2hAligned=766  dualMultiTFOk=384
+    scanned=31019  voteOk=20371(bull=6366/bear=14005)  volatilityOk=20371  structureOk=20371
+    notOverExtended=20371  nearZone=2400  prominenceOk=842  confluenceOk=842  htf2hAligned=766  dualMultiTFOk=384
     notInvalidated=384  cooldownOk=368  triggerOk=15  timingOk=0  driftOk=15  tp2RangeOk=15  opened=15
   GBP/USD:
-    scanned=29533  voteOk=19488(bull=8744/bear=10744)  volatilityOk=19488  structureOk=19488
-    notOverExtended=19488  nearZone=1214  prominenceOk=234  confluenceOk=234  htf2hAligned=198  dualMultiTFOk=157
+    scanned=29815  voteOk=19828(bull=8453/bear=11375)  volatilityOk=19828  structureOk=19828
+    notOverExtended=19828  nearZone=1214  prominenceOk=234  confluenceOk=234  htf2hAligned=198  dualMultiTFOk=157
     notInvalidated=157  cooldownOk=157  triggerOk=11  timingOk=0  driftOk=11  tp2RangeOk=11  opened=11
   USD/JPY:
-    scanned=33140  voteOk=22494(bull=18146/bear=4348)  volatilityOk=22494  structureOk=22494
-    notOverExtended=22494  nearZone=1602  prominenceOk=492  confluenceOk=492  htf2hAligned=420  dualMultiTFOk=385
+    scanned=33422  voteOk=22860(bull=18495/bear=4365)  volatilityOk=22860  structureOk=22860
+    notOverExtended=22860  nearZone=1598  prominenceOk=508  confluenceOk=508  htf2hAligned=436  dualMultiTFOk=385
     notInvalidated=385  cooldownOk=379  triggerOk=8  timingOk=0  driftOk=8  tp2RangeOk=4  opened=4
   GBP/JPY:
-    scanned=33203  voteOk=22318(bull=15046/bear=7272)  volatilityOk=22318  structureOk=22318
-    notOverExtended=22318  nearZone=2407  prominenceOk=529  confluenceOk=529  htf2hAligned=525  dualMultiTFOk=327
+    scanned=33486  voteOk=22553(bull=14693/bear=7860)  volatilityOk=22553  structureOk=22553
+    notOverExtended=22553  nearZone=2407  prominenceOk=529  confluenceOk=529  htf2hAligned=525  dualMultiTFOk=327
     notInvalidated=327  cooldownOk=327  triggerOk=5  timingOk=0  driftOk=5  tp2RangeOk=5  opened=5
   AUD/USD:
-    scanned=32593  voteOk=21752(bull=11841/bear=9911)  volatilityOk=21752  structureOk=21752
-    notOverExtended=21752  nearZone=1891  prominenceOk=630  confluenceOk=630  htf2hAligned=590  dualMultiTFOk=459
+    scanned=32875  voteOk=21921(bull=11624/bear=10297)  volatilityOk=21921  structureOk=21921
+    notOverExtended=21921  nearZone=1819  prominenceOk=585  confluenceOk=585  htf2hAligned=545  dualMultiTFOk=459
     notInvalidated=459  cooldownOk=459  triggerOk=6  timingOk=0  driftOk=6  tp2RangeOk=6  opened=6
   USD/CAD:
-    scanned=32120  voteOk=21908(bull=12569/bear=9339)  volatilityOk=21908  structureOk=21908
-    notOverExtended=21908  nearZone=1625  prominenceOk=459  confluenceOk=459  htf2hAligned=459  dualMultiTFOk=326
+    scanned=32402  voteOk=22102(bull=12979/bear=9123)  volatilityOk=22102  structureOk=22102
+    notOverExtended=22102  nearZone=1625  prominenceOk=459  confluenceOk=459  htf2hAligned=459  dualMultiTFOk=326
     notInvalidated=326  cooldownOk=326  triggerOk=42  timingOk=0  driftOk=42  tp2RangeOk=6  opened=6
   NZD/USD:
-    scanned=33138  voteOk=22201(bull=7456/bear=14745)  volatilityOk=22201  structureOk=22201
-    notOverExtended=22190  nearZone=1307  prominenceOk=571  confluenceOk=571  htf2hAligned=523  dualMultiTFOk=145
-    notInvalidated=145  cooldownOk=145  triggerOk=7  timingOk=0  driftOk=7  tp2RangeOk=7  opened=7
+    scanned=33587  voteOk=22438(bull=7271/bear=15167)  volatilityOk=22438  structureOk=22438
+    notOverExtended=22427  nearZone=1306  prominenceOk=570  confluenceOk=570  htf2hAligned=522  dualMultiTFOk=144
+    notInvalidated=144  cooldownOk=144  triggerOk=6  timingOk=0  driftOk=6  tp2RangeOk=6  opened=6
   USD/CHF:
-    scanned=32126  voteOk=19875(bull=13052/bear=6823)  volatilityOk=19875  structureOk=19875
-    notOverExtended=19875  nearZone=1652  prominenceOk=401  confluenceOk=401  htf2hAligned=401  dualMultiTFOk=239
+    scanned=32408  voteOk=20090(bull=13545/bear=6545)  volatilityOk=20090  structureOk=20090
+    notOverExtended=20090  nearZone=1652  prominenceOk=401  confluenceOk=401  htf2hAligned=401  dualMultiTFOk=239
     notInvalidated=239  cooldownOk=239  triggerOk=10  timingOk=0  driftOk=10  tp2RangeOk=10  opened=10
   EUR/JPY:
-    scanned=32184  voteOk=20677(bull=11511/bear=9166)  volatilityOk=20677  structureOk=20677
-    notOverExtended=20677  nearZone=2619  prominenceOk=839  confluenceOk=839  htf2hAligned=839  dualMultiTFOk=659
+    scanned=32466  voteOk=20828(bull=11158/bear=9670)  volatilityOk=20828  structureOk=20828
+    notOverExtended=20828  nearZone=2619  prominenceOk=839  confluenceOk=839  htf2hAligned=839  dualMultiTFOk=659
     notInvalidated=659  cooldownOk=643  triggerOk=41  timingOk=0  driftOk=41  tp2RangeOk=11  opened=11
   EUR/GBP:
-    scanned=30353  voteOk=20228(bull=7231/bear=12997)  volatilityOk=20228  structureOk=20228
-    notOverExtended=20228  nearZone=2285  prominenceOk=1491  confluenceOk=1491  htf2hAligned=1491  dualMultiTFOk=988
-    notInvalidated=988  cooldownOk=949  triggerOk=37  timingOk=0  driftOk=37  tp2RangeOk=17  opened=17
+    scanned=30635  voteOk=20337(bull=7659/bear=12678)  volatilityOk=20337  structureOk=20337
+    notOverExtended=20337  nearZone=2383  prominenceOk=1435  confluenceOk=1435  htf2hAligned=1435  dualMultiTFOk=932
+    notInvalidated=932  cooldownOk=893  triggerOk=37  timingOk=0  driftOk=37  tp2RangeOk=17  opened=17
   AUD/JPY:
-    scanned=33250  voteOk=21332(bull=14245/bear=7087)  volatilityOk=21332  structureOk=21332
-    notOverExtended=21332  nearZone=1771  prominenceOk=645  confluenceOk=645  htf2hAligned=565  dualMultiTFOk=293
+    scanned=33533  voteOk=21408(bull=13912/bear=7496)  volatilityOk=21408  structureOk=21408
+    notOverExtended=21408  nearZone=1747  prominenceOk=645  confluenceOk=645  htf2hAligned=565  dualMultiTFOk=293
     notInvalidated=293  cooldownOk=286  triggerOk=4  timingOk=0  driftOk=4  tp2RangeOk=4  opened=4
   EUR/AUD:
-    scanned=31375  voteOk=21963(bull=6448/bear=15515)  volatilityOk=21963  structureOk=21963
-    notOverExtended=21963  nearZone=1696  prominenceOk=545  confluenceOk=545  htf2hAligned=495  dualMultiTFOk=282
-    notInvalidated=282  cooldownOk=248  triggerOk=13  timingOk=0  driftOk=13  tp2RangeOk=13  opened=13
+    scanned=31765  voteOk=22206(bull=6816/bear=15390)  volatilityOk=22206  structureOk=22206
+    notOverExtended=22206  nearZone=1672  prominenceOk=532  confluenceOk=532  htf2hAligned=482  dualMultiTFOk=269
+    notInvalidated=269  cooldownOk=235  triggerOk=12  timingOk=0  driftOk=12  tp2RangeOk=12  opened=12
   GBP/CAD:
-    scanned=32347  voteOk=20470(bull=10331/bear=10139)  volatilityOk=20470  structureOk=20470
-    notOverExtended=20470  nearZone=1996  prominenceOk=414  confluenceOk=414  htf2hAligned=414  dualMultiTFOk=235
+    scanned=32629  voteOk=20940(bull=10197/bear=10743)  volatilityOk=20940  structureOk=20940
+    notOverExtended=20940  nearZone=1975  prominenceOk=414  confluenceOk=414  htf2hAligned=414  dualMultiTFOk=235
     notInvalidated=235  cooldownOk=235  triggerOk=8  timingOk=0  driftOk=8  tp2RangeOk=7  opened=7
 
 ── PATTERN FREQUENCY ───────────────────────────────────────────────
   CLOSE_REJECTION      87x
-  PIN_BAR              48x
-  ENGULFING            47x
+  PIN_BAR              47x
+  ENGULFING            45x
   LIQUIDITY_SWEEP      40x
-  POC_RECLAIM          40x
+  POC_RECLAIM          39x
   VAH_VAL_RECLAIM      11x
 
 ── RECENT TRADES (last 20) ─────────────────────────────────────────
-  ✅ 2025-12-22 05:45 | EUR/AUD SELL | TP1+TP2 | +1.39R | 4/6 | PIN_BAR+ENGULFING
+  ✅ 2026-11-05 14:45 | AUD/JPY SELL | TP1+TP2 | +1.85R | 4/6 | POC_RECLAIM+CLOSE_REJECTION
   ❌ 2026-01-21 02:45 | EUR/AUD BUY | BE | 0R | 5/6 | CLOSE_REJECTION
   ✅ 2026-04-06 19:45 | EUR/AUD SELL | TIMEOUT | +1.91R | 4/6 | ENGULFING+CLOSE_REJECTION
   ✅ 2026-05-20 14:45 | EUR/AUD SELL | TP1+TP2 | +1.29R | 5/6 | POC_RECLAIM+CLOSE_REJECTION

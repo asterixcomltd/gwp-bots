@@ -2555,9 +2555,9 @@
       "pastPOC": 210.6516277
     },
     "nakedPOC": {
-      "naked": true,
-      "priorPOC": 203.18053017,
-      "tested": false,
+      "naked": false,
+      "priorPOC": null,
+      "tested": null,
       "aligned": false
     },
     "multiTFPOC": {
@@ -3667,74 +3667,6 @@
   },
   {
     "symbol": "NZD/USD",
-    "direction": "SELL",
-    "entryTime": 1766090700,
-    "entryPrice": 0.5795655,
-    "slPrice": 0.5795655,
-    "tp1Price": 0.574775,
-    "tp2Price": 0.56613878535,
-    "origSlPrice": 0.5834565582472272,
-    "rr1": 1.23,
-    "rr2": 3.45,
-    "patterns": [
-      "POC_RECLAIM",
-      "ENGULFING"
-    ],
-    "pivot": "VWAP",
-    "fibPct": "78.6%",
-    "voteTally": "4/6",
-    "agreeing": [
-      "M15",
-      "M30",
-      "H1",
-      "H3"
-    ],
-    "voteTotal": 6,
-    "structLabel": "H2",
-    "confluenceScore": 1,
-    "td9Confirms": false,
-    "slAtrMult": 0.25,
-    "prominence": {
-      "prominenceRatio": 2.2864067745105277,
-      "computed": true
-    },
-    "migration": {
-      "migrating": false,
-      "direction": null,
-      "distance": 0,
-      "currentPOC": null,
-      "pastPOC": null
-    },
-    "nakedPOC": {
-      "naked": false,
-      "priorPOC": null,
-      "tested": null,
-      "aligned": false
-    },
-    "multiTFPOC": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3"
-      ]
-    },
-    "multiTFFib": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "beMoved": true,
-    "tp1Hit": true,
-    "halfR": 1.23,
-    "result": "TP1+BE",
-    "exitPrice": 0.5795655,
-    "rr": 0.61,
-    "exitTime": 1766413800,
-    "hoursHeld": 90
-  },
-  {
-    "symbol": "NZD/USD",
     "direction": "BUY",
     "entryTime": 1768779900,
     "entryPrice": 0.5733686,
@@ -4239,9 +4171,9 @@
     "migration": {
       "migrating": false,
       "direction": null,
-      "distance": -0.0001716565499999545,
-      "currentPOC": 0.79527210345,
-      "pastPOC": 0.7954437599999999
+      "distance": 0,
+      "currentPOC": null,
+      "pastPOC": null
     },
     "nakedPOC": {
       "naked": false,
@@ -7038,74 +6970,6 @@
     "rr": 1.85,
     "exitTime": 1793893500,
     "hoursHeld": 1
-  },
-  {
-    "symbol": "EUR/AUD",
-    "direction": "SELL",
-    "entryTime": 1766382300,
-    "entryPrice": 1.7737335600000002,
-    "slPrice": 1.7737335600000002,
-    "tp1Price": 1.76445,
-    "tp2Price": 1.76223915,
-    "origSlPrice": 1.7812277864801767,
-    "rr1": 1.24,
-    "rr2": 1.53,
-    "patterns": [
-      "PIN_BAR",
-      "ENGULFING"
-    ],
-    "pivot": "VWAP",
-    "fibPct": "78.6%",
-    "voteTally": "4/6",
-    "agreeing": [
-      "M15",
-      "M30",
-      "H1",
-      "H3"
-    ],
-    "voteTotal": 6,
-    "structLabel": "H2",
-    "confluenceScore": 2,
-    "td9Confirms": false,
-    "slAtrMult": 0.25,
-    "prominence": {
-      "prominenceRatio": 3.3604209295527885,
-      "computed": true
-    },
-    "migration": {
-      "migrating": false,
-      "direction": null,
-      "distance": 0,
-      "currentPOC": null,
-      "pastPOC": null
-    },
-    "nakedPOC": {
-      "naked": false,
-      "priorPOC": null,
-      "tested": null,
-      "aligned": false
-    },
-    "multiTFPOC": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3"
-      ]
-    },
-    "multiTFFib": {
-      "anyAligned": true,
-      "alignedLabels": [
-        "H3",
-        "H4"
-      ]
-    },
-    "beMoved": true,
-    "tp1Hit": true,
-    "halfR": 1.24,
-    "result": "TP1+TP2",
-    "exitPrice": 1.76223915,
-    "rr": 1.39,
-    "exitTime": 1766479500,
-    "hoursHeld": 27
   },
   {
     "symbol": "EUR/AUD",
