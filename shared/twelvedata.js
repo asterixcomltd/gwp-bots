@@ -265,7 +265,11 @@ module.exports = function createTwelveDataClient(config) {
         return applyVolumeFallback(cached.bars.slice(-limit).map(b => ({ ...b })));
       }
       const startDate = new Date((lastBarTime + 1) * 1000).toISOString().slice(0, 19).replace('T', ' ');
-      const data = await request({ symbol, interval, order: 'ASC', start_date: startDate });
+      // v1.3.1: explicit outputsize. Twelve Data's DEFAULT outputsize is 30 bars; after any gap
+      // longer than 30 bars (an overnight/weekend pause between market-hours-only scans, or a
+      // throttled GitHub cron) the cache used to catch up only 30 bars per scan and serve stale
+      // candles in between. One request still costs one credit regardless of how many bars return.
+      const data = await request({ symbol, interval, order: 'ASC', start_date: startDate, outputsize: 5000 });
       if (data && data.__dailyExhausted) {
         console.error(`  ⚠️ ${symbol} ${interval}: serving cached data (possibly stale) — daily credit budget exhausted.`);
         return applyVolumeFallback(cached.bars.slice(-limit).map(b => ({ ...b })));
