@@ -1,5 +1,81 @@
 [
   {
+    "symbol": "NZD/USD",
+    "signal": "FIRED",
+    "direction": "SELL",
+    "entryTime": 1798440300,
+    "entryPrice": 0.5387644,
+    "slPrice": 0.5412394305279333,
+    "tp1Price": 0.53579,
+    "tp2Price": 0.53411935,
+    "risk": 0.0024750305279332974,
+    "rr1": 1.2017629546103943,
+    "rr2": 1.8767647297986074,
+    "confluencePivot": "VWAP",
+    "fibPct": "78.6%",
+    "patterns": [
+      "POC_RECLAIM",
+      "ENGULFING",
+      "LIQUIDITY_SWEEP"
+    ],
+    "voteTally": "4/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H1",
+      "H4"
+    ],
+    "riskMult": 0.65,
+    "biasByTF": {
+      "M15": "BEARISH",
+      "M30": "BEARISH",
+      "H1": "BEARISH",
+      "H2": "NEUTRAL",
+      "H3": "NEUTRAL",
+      "H4": "BEARISH"
+    },
+    "bias30m": "BEARISH",
+    "bias2h": "NEUTRAL",
+    "bias15m": "BEARISH",
+    "td9Confirms": false,
+    "slAtrMult": 0.25,
+    "prominence": {
+      "prominenceRatio": 1.426650850138382,
+      "computed": true
+    },
+    "migration": {
+      "migrating": true,
+      "direction": "DOWN",
+      "distance": -0.025261199999999984,
+      "currentPOC": 0.53799025,
+      "pastPOC": 0.56325145
+    },
+    "nakedPOC": {
+      "naked": true,
+      "priorPOC": 0.56339625,
+      "tested": false,
+      "aligned": false
+    },
+    "multiTFPOC": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "multiTFFib": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "freshPrice": 0.53745,
+    "driftPct": 0.244,
+    "alertDelivered": true,
+    "time": "2026-12-28T07:05:41.479Z"
+  },
+  {
     "symbol": "USD/CAD",
     "signal": "FIRED",
     "direction": "SELL",
