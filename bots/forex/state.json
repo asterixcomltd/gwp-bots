@@ -1,13 +1,13 @@
 {
-  "_lastRunAt": "2026-12-28T09:35:56.371Z",
+  "_lastRunAt": "2026-12-28T10:07:48.573Z",
   "XAU/USD": {
     "signal": "WAITING_FOR_ZONE",
     "direction": "SELL",
-    "price": 3596.87828,
+    "price": 3605.1258,
     "biasByTF": {
       "M15": "BEARISH",
       "M30": "BEARISH",
-      "H1": "BEARISH",
+      "H1": "NEUTRAL",
       "H2": "BEARISH",
       "H3": "BEARISH",
       "H4": "BEARISH"
@@ -15,30 +15,20 @@
     "bias30m": "BEARISH",
     "bias2h": "BEARISH",
     "bias15m": "BEARISH",
-    "voteTally": "6/6",
+    "voteTally": "5/6",
     "agreeing": [
       "M15",
       "M30",
-      "H1",
       "H2",
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-28T09:32:44.322Z"
+    "updatedAt": "2026-12-28T10:02:52.474Z"
   },
   "EUR/USD": {
-    "signal": "SCANNED",
-    "price": 1.06803,
+    "signal": "WAITING_FOR_ZONE",
     "direction": "SELL",
-    "voteTally": "6/6",
-    "agreeing": [
-      "M15",
-      "M30",
-      "H1",
-      "H2",
-      "H3",
-      "H4"
-    ],
+    "price": 1.06846,
     "biasByTF": {
       "M15": "BEARISH",
       "M30": "BEARISH",
@@ -50,18 +40,21 @@
     "bias30m": "BEARISH",
     "bias2h": "BEARISH",
     "bias15m": "BEARISH",
-    "poc": 1.0969164,
-    "vah": 1.1021915999999998,
-    "val": 1.0720475999999999,
-    "swingHigh": 1.07951,
-    "swingLow": 1.0647,
-    "atrStruct": 0.0027252191499958374,
-    "updatedAt": "2026-12-28T09:33:00.361Z"
+    "voteTally": "6/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H1",
+      "H2",
+      "H3",
+      "H4"
+    ],
+    "updatedAt": "2026-12-28T10:03:16.478Z"
   },
   "GBP/USD": {
     "signal": "WAITING_FOR_ZONE",
     "direction": "SELL",
-    "price": 1.27628,
+    "price": 1.27643,
     "biasByTF": {
       "M15": "BEARISH",
       "M30": "BEARISH",
@@ -82,11 +75,11 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-28T09:33:16.312Z"
+    "updatedAt": "2026-12-28T10:03:40.484Z"
   },
   "USD/CHF": {
     "signal": "SCANNED",
-    "price": 0.86505,
+    "price": 0.86478,
     "direction": "BUY",
     "voteTally": "6/6",
     "agreeing": [
@@ -110,15 +103,15 @@
     "bias15m": "BULLISH",
     "poc": 0.860788,
     "vah": 0.874012,
-    "val": 0.84574,
+    "val": 0.8461960000000001,
     "swingHigh": 0.87424,
     "swingLow": 0.85355,
-    "atrStruct": 0.00237850327922804,
-    "updatedAt": "2026-12-28T09:34:36.342Z"
+    "atrStruct": 0.0023221816164260356,
+    "updatedAt": "2026-12-28T10:05:48.525Z"
   },
   "NZD/USD": {
     "signal": "SCANNED",
-    "price": 0.53729,
+    "price": 0.53735,
     "direction": "SELL",
     "voteTally": "4/6",
     "agreeing": [
@@ -143,12 +136,12 @@
     "val": 0.53411935,
     "swingHigh": 0.54099,
     "swingLow": 0.53059,
-    "atrStruct": 0.001056456246609739,
-    "updatedAt": "2026-12-28T09:34:20.347Z"
+    "atrStruct": 0.0010602808004233331,
+    "updatedAt": "2026-12-28T10:05:24.522Z"
   },
   "AUD/USD": {
     "signal": "SCANNED",
-    "price": 0.64856,
+    "price": 0.64937,
     "direction": "SELL",
     "voteTally": "4/6",
     "agreeing": [
@@ -168,18 +161,18 @@
     "bias30m": "BEARISH",
     "bias2h": "NEUTRAL",
     "bias15m": "BEARISH",
-    "poc": 0.65207605,
-    "vah": 0.66377235,
-    "val": 0.6441527499999999,
+    "poc": 0.651949,
+    "vah": 0.663917,
+    "val": 0.644095,
     "swingHigh": 0.65398,
     "swingLow": 0.63755,
-    "atrStruct": 0.0012258094196222976,
-    "updatedAt": "2026-12-28T09:34:04.319Z"
+    "atrStruct": 0.0012332516039349946,
+    "updatedAt": "2026-12-28T10:04:52.501Z"
   },
   "USD/CAD": {
     "signal": "NO_AGREEMENT",
     "direction": null,
-    "price": 1.43522,
+    "price": 1.43616,
     "biasByTF": {
       "M15": "BULLISH",
       "M30": "BULLISH",
@@ -191,12 +184,12 @@
     "bias30m": "BULLISH",
     "bias2h": "NEUTRAL",
     "bias15m": "BULLISH",
-    "updatedAt": "2026-12-28T09:34:12.338Z"
+    "updatedAt": "2026-12-28T10:05:08.514Z"
   },
   "USD/JPY": {
     "signal": "WAITING_FOR_ZONE",
     "direction": "BUY",
-    "price": 162.69109,
+    "price": 162.90021,
     "biasByTF": {
       "M15": "BULLISH",
       "M30": "BULLISH",
@@ -217,19 +210,12 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-28T09:33:32.312Z"
+    "updatedAt": "2026-12-28T10:04:04.485Z"
   },
   "GBP/JPY": {
-    "signal": "SCANNED",
-    "price": 207.64601,
+    "signal": "WAITING_FOR_ZONE",
     "direction": "BUY",
-    "voteTally": "4/6",
-    "agreeing": [
-      "M15",
-      "M30",
-      "H1",
-      "H3"
-    ],
+    "price": 207.95625,
     "biasByTF": {
       "M15": "BULLISH",
       "M30": "BULLISH",
@@ -241,23 +227,25 @@
     "bias30m": "BULLISH",
     "bias2h": "NEUTRAL",
     "bias15m": "BULLISH",
-    "poc": 208.7264587,
-    "vah": 209.52976569999998,
-    "val": 206.90562949999997,
-    "swingHigh": 208.90466,
-    "swingLow": 205.4329,
-    "atrStruct": 0.35256016130976825,
-    "updatedAt": "2026-12-28T09:33:48.319Z"
-  },
-  "EUR/JPY": {
-    "signal": "SCANNED",
-    "price": 173.7565,
-    "direction": "BUY",
-    "voteTally": "5/6",
+    "voteTally": "4/6",
     "agreeing": [
       "M15",
       "M30",
       "H1",
+      "H3"
+    ],
+    "updatedAt": "2026-12-28T10:04:28.506Z"
+  },
+  "EUR/JPY": {
+    "signal": "SCANNED",
+    "price": 174.04349,
+    "direction": "BUY",
+    "voteTally": "6/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H1",
+      "H2",
       "H3",
       "H4"
     ],
@@ -265,29 +253,29 @@
       "M15": "BULLISH",
       "M30": "BULLISH",
       "H1": "BULLISH",
-      "H2": "NEUTRAL",
+      "H2": "BULLISH",
       "H3": "BULLISH",
       "H4": "BULLISH"
     },
     "bias30m": "BULLISH",
-    "bias2h": "NEUTRAL",
+    "bias2h": "BULLISH",
     "bias15m": "BULLISH",
     "poc": 173.9950814,
     "vah": 175.1372054,
     "val": 173.500161,
     "swingHigh": 174.55326,
     "swingLow": 172.26286,
-    "atrStruct": 0.49816053467114807,
-    "updatedAt": "2026-12-28T09:34:52.349Z"
+    "atrStruct": 0.4906219250517819,
+    "updatedAt": "2026-12-28T10:06:12.537Z"
   },
   "EUR/GBP": {
     "signal": "NO_AGREEMENT",
     "direction": null,
-    "price": 0.83688,
+    "price": 0.83702,
     "biasByTF": {
       "M15": "BEARISH",
       "M30": "NEUTRAL",
-      "H1": "BEARISH",
+      "H1": "NEUTRAL",
       "H2": "NEUTRAL",
       "H3": "BEARISH",
       "H4": "BULLISH"
@@ -295,36 +283,37 @@
     "bias30m": "NEUTRAL",
     "bias2h": "NEUTRAL",
     "bias15m": "BEARISH",
-    "updatedAt": "2026-12-28T09:35:08.350Z"
+    "updatedAt": "2026-12-28T10:06:36.544Z"
   },
   "AUD/JPY": {
     "signal": "WAITING_FOR_ZONE",
     "direction": "BUY",
-    "price": 105.51262,
+    "price": 105.78662,
     "biasByTF": {
       "M15": "BULLISH",
       "M30": "BULLISH",
       "H1": "BULLISH",
-      "H2": "NEUTRAL",
+      "H2": "BULLISH",
       "H3": "BULLISH",
       "H4": "NEUTRAL"
     },
     "bias30m": "BULLISH",
-    "bias2h": "NEUTRAL",
+    "bias2h": "BULLISH",
     "bias15m": "BULLISH",
-    "voteTally": "4/6",
+    "voteTally": "5/6",
     "agreeing": [
       "M15",
       "M30",
       "H1",
+      "H2",
       "H3"
     ],
-    "updatedAt": "2026-12-28T09:35:24.360Z"
+    "updatedAt": "2026-12-28T10:07:00.567Z"
   },
   "EUR/AUD": {
     "signal": "NO_AGREEMENT",
     "direction": null,
-    "price": 1.64678,
+    "price": 1.64532,
     "biasByTF": {
       "M15": "BULLISH",
       "M30": "NEUTRAL",
@@ -336,12 +325,12 @@
     "bias30m": "NEUTRAL",
     "bias2h": "NEUTRAL",
     "bias15m": "BULLISH",
-    "updatedAt": "2026-12-28T09:35:40.358Z"
+    "updatedAt": "2026-12-28T10:07:24.563Z"
   },
   "GBP/CAD": {
     "signal": "WAITING_FOR_ZONE",
     "direction": "SELL",
-    "price": 1.8317,
+    "price": 1.83311,
     "biasByTF": {
       "M15": "BEARISH",
       "M30": "BEARISH",
@@ -362,6 +351,6 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-28T09:35:56.364Z"
+    "updatedAt": "2026-12-28T10:07:48.567Z"
   }
 }
