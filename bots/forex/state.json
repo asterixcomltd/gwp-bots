@@ -1,5 +1,5 @@
 {
-  "_lastRunAt": "2026-12-28T13:05:55.289Z",
+  "_lastRunAt": "2026-12-28T13:36:04.065Z",
   "XAU/USD": {
     "signal": "WAITING_FOR_ZONE",
     "direction": "SELL",
@@ -24,7 +24,7 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-28T13:02:43.221Z"
+    "updatedAt": "2026-12-28T13:32:51.984Z"
   },
   "EUR/USD": {
     "signal": "WAITING_FOR_ZONE",
@@ -50,7 +50,7 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-28T13:02:59.220Z"
+    "updatedAt": "2026-12-28T13:33:07.999Z"
   },
   "GBP/USD": {
     "signal": "WAITING_FOR_ZONE",
@@ -74,7 +74,7 @@
       "H1",
       "H4"
     ],
-    "updatedAt": "2026-12-28T13:03:15.231Z"
+    "updatedAt": "2026-12-28T13:33:24.002Z"
   },
   "USD/CHF": {
     "signal": "SCANNED",
@@ -106,7 +106,7 @@
     "swingHigh": 0.87424,
     "swingLow": 0.85355,
     "atrStruct": 0.0022677400723956046,
-    "updatedAt": "2026-12-28T13:04:35.255Z"
+    "updatedAt": "2026-12-28T13:34:44.030Z"
   },
   "NZD/USD": {
     "signal": "SCANNED",
@@ -136,7 +136,7 @@
     "swingHigh": 0.54099,
     "swingLow": 0.53059,
     "atrStruct": 0.0010359750289645195,
-    "updatedAt": "2026-12-28T13:04:19.261Z"
+    "updatedAt": "2026-12-28T13:34:28.012Z"
   },
   "AUD/USD": {
     "signal": "SCANNED",
@@ -166,24 +166,24 @@
     "swingHigh": 0.65398,
     "swingLow": 0.63755,
     "atrStruct": 0.0012037336322253552,
-    "updatedAt": "2026-12-28T13:04:03.269Z"
+    "updatedAt": "2026-12-28T13:34:12.009Z"
   },
   "USD/CAD": {
     "signal": "NO_AGREEMENT",
     "direction": null,
     "price": 1.43618,
     "biasByTF": {
-      "M15": "BULLISH",
-      "M30": "BULLISH",
+      "M15": "BEARISH",
+      "M30": "BEARISH",
       "H1": "BULLISH",
       "H2": "NEUTRAL",
       "H3": "BEARISH",
       "H4": "NEUTRAL"
     },
-    "bias30m": "BULLISH",
+    "bias30m": "BEARISH",
     "bias2h": "NEUTRAL",
-    "bias15m": "BULLISH",
-    "updatedAt": "2026-12-28T13:04:11.248Z"
+    "bias15m": "BEARISH",
+    "updatedAt": "2026-12-28T13:34:20.010Z"
   },
   "USD/JPY": {
     "signal": "WAITING_FOR_ZONE",
@@ -209,7 +209,7 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-28T13:03:31.244Z"
+    "updatedAt": "2026-12-28T13:33:40.019Z"
   },
   "GBP/JPY": {
     "signal": "WAITING_FOR_ZONE",
@@ -233,7 +233,7 @@
       "H1",
       "H3"
     ],
-    "updatedAt": "2026-12-28T13:03:47.247Z"
+    "updatedAt": "2026-12-28T13:33:56.004Z"
   },
   "EUR/JPY": {
     "signal": "NO_AGREEMENT",
@@ -250,7 +250,7 @@
     "bias30m": "NEUTRAL",
     "bias2h": "NEUTRAL",
     "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-28T13:04:51.260Z"
+    "updatedAt": "2026-12-28T13:35:00.026Z"
   },
   "EUR/GBP": {
     "signal": "SCANNED",
@@ -281,7 +281,7 @@
     "swingHigh": 0.84135,
     "swingLow": 0.83205,
     "atrStruct": 0.0019187938986930345,
-    "updatedAt": "2026-12-28T13:05:07.271Z"
+    "updatedAt": "2026-12-28T13:35:16.032Z"
   },
   "AUD/JPY": {
     "signal": "WAITING_FOR_ZONE",
@@ -307,14 +307,14 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-28T13:05:23.270Z"
+    "updatedAt": "2026-12-28T13:35:32.125Z"
   },
   "EUR/AUD": {
     "signal": "WAITING_FOR_ZONE",
     "direction": "SELL",
     "price": 1.64354,
     "biasByTF": {
-      "M15": "NEUTRAL",
+      "M15": "BEARISH",
       "M30": "BEARISH",
       "H1": "NEUTRAL",
       "H2": "BEARISH",
@@ -323,31 +323,40 @@
     },
     "bias30m": "BEARISH",
     "bias2h": "BEARISH",
-    "bias15m": "NEUTRAL",
-    "voteTally": "4/6",
+    "bias15m": "BEARISH",
+    "voteTally": "5/6",
     "agreeing": [
+      "M15",
       "M30",
       "H2",
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-28T13:05:39.275Z"
+    "updatedAt": "2026-12-28T13:35:48.056Z"
   },
   "GBP/CAD": {
-    "signal": "NO_AGREEMENT",
-    "direction": null,
+    "signal": "WAITING_FOR_ZONE",
+    "direction": "SELL",
     "price": 1.83433,
     "biasByTF": {
-      "M15": "NEUTRAL",
-      "M30": "NEUTRAL",
+      "M15": "BEARISH",
+      "M30": "BEARISH",
       "H1": "NEUTRAL",
       "H2": "BEARISH",
       "H3": "BEARISH",
       "H4": "BEARISH"
     },
-    "bias30m": "NEUTRAL",
+    "bias30m": "BEARISH",
     "bias2h": "BEARISH",
-    "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-28T13:05:55.284Z"
+    "bias15m": "BEARISH",
+    "voteTally": "5/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H2",
+      "H3",
+      "H4"
+    ],
+    "updatedAt": "2026-12-28T13:36:04.060Z"
   }
 }
