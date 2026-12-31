@@ -1,28 +1,21 @@
 {
-  "_lastRunAt": "2026-12-31T15:54:35.008Z",
+  "_lastRunAt": "2026-12-31T16:24:21.088Z",
   "MSFT": {
-    "signal": "WAITING_FOR_ZONE",
-    "direction": "BUY",
+    "signal": "NO_AGREEMENT",
+    "direction": null,
     "price": 461.76001,
     "biasByTF": {
-      "M15": "BULLISH",
-      "M30": "BULLISH",
+      "M15": "NEUTRAL",
+      "M30": "NEUTRAL",
       "H1": "BULLISH",
       "H2": "BULLISH",
       "H3": "NEUTRAL",
       "H4": "BEARISH"
     },
-    "bias30m": "BULLISH",
+    "bias30m": "NEUTRAL",
     "bias2h": "BULLISH",
-    "bias15m": "BULLISH",
-    "voteTally": "4/6",
-    "agreeing": [
-      "M15",
-      "M30",
-      "H1",
-      "H2"
-    ],
-    "updatedAt": "2026-12-31T15:48:10.861Z"
+    "bias15m": "NEUTRAL",
+    "updatedAt": "2026-12-31T16:17:56.968Z"
   },
   "GOOGL": {
     "signal": "NO_AGREEMENT",
@@ -30,16 +23,16 @@
     "price": 281.82001,
     "biasByTF": {
       "M15": "NEUTRAL",
-      "M30": "BULLISH",
+      "M30": "NEUTRAL",
       "H1": "BEARISH",
       "H2": "BULLISH",
       "H3": "BULLISH",
       "H4": "NEUTRAL"
     },
-    "bias30m": "BULLISH",
+    "bias30m": "NEUTRAL",
     "bias2h": "BULLISH",
     "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-31T15:49:22.890Z"
+    "updatedAt": "2026-12-31T16:19:08.973Z"
   },
   "META": {
     "signal": "WAITING_FOR_ZONE",
@@ -63,7 +56,7 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-31T15:49:46.902Z"
+    "updatedAt": "2026-12-31T16:19:32.979Z"
   },
   "TSLA": {
     "signal": "WAITING_FOR_ZONE",
@@ -87,7 +80,7 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-31T15:50:10.925Z"
+    "updatedAt": "2026-12-31T16:19:56.995Z"
   },
   "AMD": {
     "signal": "NO_AGREEMENT",
@@ -104,7 +97,7 @@
     "bias30m": "NEUTRAL",
     "bias2h": "NEUTRAL",
     "bias15m": "BEARISH",
-    "updatedAt": "2026-12-31T15:50:34.929Z"
+    "updatedAt": "2026-12-31T16:20:21.009Z"
   },
   "NFLX": {
     "signal": "WAITING_FOR_ZONE",
@@ -129,7 +122,7 @@
       "H2",
       "H3"
     ],
-    "updatedAt": "2026-12-31T15:50:58.935Z"
+    "updatedAt": "2026-12-31T16:20:45.025Z"
   },
   "NVDA": {
     "signal": "NO_AGREEMENT",
@@ -146,7 +139,7 @@
     "bias30m": "BEARISH",
     "bias2h": "NEUTRAL",
     "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-31T15:48:34.875Z"
+    "updatedAt": "2026-12-31T16:18:20.966Z"
   },
   "AMZN": {
     "signal": "WAITING_FOR_ZONE",
@@ -172,7 +165,7 @@
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-31T15:48:58.885Z"
+    "updatedAt": "2026-12-31T16:18:44.964Z"
   },
   "AVGO": {
     "signal": "NO_AGREEMENT",
@@ -189,14 +182,21 @@
     "bias30m": "NEUTRAL",
     "bias2h": "BULLISH",
     "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-31T15:51:22.936Z"
+    "updatedAt": "2026-12-31T16:21:09.008Z"
   },
   "AAPL": {
-    "signal": "NO_AGREEMENT",
-    "direction": null,
+    "signal": "SCANNED",
     "price": 339.81,
+    "direction": "SELL",
+    "voteTally": "4/6",
+    "agreeing": [
+      "M15",
+      "H1",
+      "H2",
+      "H4"
+    ],
     "biasByTF": {
-      "M15": "NEUTRAL",
+      "M15": "BEARISH",
       "M30": "NEUTRAL",
       "H1": "BEARISH",
       "H2": "BEARISH",
@@ -205,8 +205,14 @@
     },
     "bias30m": "NEUTRAL",
     "bias2h": "BEARISH",
-    "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-31T15:47:46.865Z"
+    "bias15m": "BEARISH",
+    "poc": 350.61385,
+    "vah": 359.31865,
+    "val": 345.53605,
+    "swingHigh": 352.73001,
+    "swingLow": 323.23,
+    "atrStruct": 2.0511594029533966,
+    "updatedAt": "2026-12-31T16:17:32.956Z"
   },
   "SPCX": {
     "signal": "NO_AGREEMENT",
@@ -223,7 +229,7 @@
     "bias30m": "NEUTRAL",
     "bias2h": "BULLISH",
     "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-31T15:51:46.942Z"
+    "updatedAt": "2026-12-31T16:21:33.037Z"
   },
   "SPY": {
     "signal": "NO_AGREEMENT",
@@ -240,7 +246,7 @@
     "bias30m": "NEUTRAL",
     "bias2h": "BULLISH",
     "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-31T15:52:10.946Z"
+    "updatedAt": "2026-12-31T16:21:57.034Z"
   },
   "QQQ": {
     "signal": "WAITING_FOR_ZONE",
@@ -264,7 +270,7 @@
       "H2",
       "H3"
     ],
-    "updatedAt": "2026-12-31T15:52:34.972Z"
+    "updatedAt": "2026-12-31T16:22:21.100Z"
   },
   "JPM": {
     "signal": "NO_AGREEMENT",
@@ -281,7 +287,7 @@
     "bias30m": "NEUTRAL",
     "bias2h": "BULLISH",
     "bias15m": "NEUTRAL",
-    "updatedAt": "2026-12-31T15:52:58.990Z"
+    "updatedAt": "2026-12-31T16:22:45.047Z"
   },
   "V": {
     "signal": "WAITING_FOR_ZONE",
@@ -289,25 +295,24 @@
     "price": 442.84,
     "biasByTF": {
       "M15": "BULLISH",
-      "M30": "BULLISH",
+      "M30": "NEUTRAL",
       "H1": "BULLISH",
       "H2": "BULLISH",
       "H3": "BULLISH",
       "H4": "BULLISH"
     },
-    "bias30m": "BULLISH",
+    "bias30m": "NEUTRAL",
     "bias2h": "BULLISH",
     "bias15m": "BULLISH",
-    "voteTally": "6/6",
+    "voteTally": "5/6",
     "agreeing": [
       "M15",
-      "M30",
       "H1",
       "H2",
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-31T15:53:22.981Z"
+    "updatedAt": "2026-12-31T16:23:09.069Z"
   },
   "MA": {
     "signal": "WAITING_FOR_ZONE",
@@ -315,24 +320,23 @@
     "price": 676.10999,
     "biasByTF": {
       "M15": "NEUTRAL",
-      "M30": "BULLISH",
+      "M30": "NEUTRAL",
       "H1": "BULLISH",
       "H2": "BULLISH",
       "H3": "BULLISH",
       "H4": "BULLISH"
     },
-    "bias30m": "BULLISH",
+    "bias30m": "NEUTRAL",
     "bias2h": "BULLISH",
     "bias15m": "NEUTRAL",
-    "voteTally": "5/6",
+    "voteTally": "4/6",
     "agreeing": [
-      "M30",
       "H1",
       "H2",
       "H3",
       "H4"
     ],
-    "updatedAt": "2026-12-31T15:53:46.986Z"
+    "updatedAt": "2026-12-31T16:23:33.048Z"
   },
   "XOM": {
     "signal": "NO_AGREEMENT",
@@ -349,7 +353,7 @@
     "bias30m": "BULLISH",
     "bias2h": "NEUTRAL",
     "bias15m": "BULLISH",
-    "updatedAt": "2026-12-31T15:54:10.987Z"
+    "updatedAt": "2026-12-31T16:23:57.093Z"
   },
   "DIA": {
     "signal": "NO_AGREEMENT",
@@ -357,15 +361,15 @@
     "price": 498.85001,
     "biasByTF": {
       "M15": "BEARISH",
-      "M30": "NEUTRAL",
+      "M30": "BEARISH",
       "H1": "BULLISH",
       "H2": "BULLISH",
       "H3": "BULLISH",
       "H4": "BEARISH"
     },
-    "bias30m": "NEUTRAL",
+    "bias30m": "BEARISH",
     "bias2h": "BULLISH",
     "bias15m": "BEARISH",
-    "updatedAt": "2026-12-31T15:54:35.005Z"
+    "updatedAt": "2026-12-31T16:24:21.081Z"
   }
 }
