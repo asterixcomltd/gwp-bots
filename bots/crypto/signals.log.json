@@ -3,6 +3,82 @@
     "symbol": "ETH-USDT",
     "signal": "FIRED",
     "direction": "SELL",
+    "entryTime": 1798890300,
+    "entryPrice": 1592.24588,
+    "slPrice": 1663.685736195578,
+    "tp1Price": 1503.42,
+    "tp2Price": 1373.1799999999998,
+    "risk": 71.43985619557816,
+    "rr1": 1.24336588467962,
+    "rr2": 3.066437863484381,
+    "confluencePivot": "VWAP",
+    "fibPct": "78.6%",
+    "patterns": [
+      "ENGULFING",
+      "CLOSE_REJECTION"
+    ],
+    "voteTally": "5/6",
+    "agreeing": [
+      "M15",
+      "M30",
+      "H1",
+      "H3",
+      "H4"
+    ],
+    "riskMult": 1,
+    "biasByTF": {
+      "M15": "BEARISH",
+      "M30": "BEARISH",
+      "H1": "BEARISH",
+      "H2": "BULLISH",
+      "H3": "BEARISH",
+      "H4": "BEARISH"
+    },
+    "bias30m": "BEARISH",
+    "bias2h": "BULLISH",
+    "bias15m": "BEARISH",
+    "td9Confirms": false,
+    "slAtrMult": 0.25,
+    "prominence": {
+      "prominenceRatio": 3.1509553432891555,
+      "computed": true
+    },
+    "migration": {
+      "migrating": true,
+      "direction": "DOWN",
+      "distance": -93.1259,
+      "currentPOC": 1518.1399999999999,
+      "pastPOC": 1611.2658999999999
+    },
+    "nakedPOC": {
+      "naked": false,
+      "priorPOC": 1741.0418,
+      "tested": true,
+      "aligned": false
+    },
+    "multiTFPOC": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "multiTFFib": {
+      "anyAligned": true,
+      "alignedLabels": [
+        "H3",
+        "H4"
+      ]
+    },
+    "freshPrice": 1531.87,
+    "driftPct": 3.792,
+    "alertDelivered": true,
+    "time": "2027-01-02T12:10:16.903Z"
+  },
+  {
+    "symbol": "ETH-USDT",
+    "signal": "FIRED",
+    "direction": "SELL",
     "entryTime": 1797932700,
     "entryPrice": 1526.27706,
     "slPrice": 1593.938050245319,
